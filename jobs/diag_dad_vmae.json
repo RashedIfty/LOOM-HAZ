@@ -1,0 +1,351 @@
+{
+ "session_hours": 4.0,
+ "resume_glob": "runs/**",
+ "pip": [],
+ "gpu0": [
+  {
+   "name": "diag_vmae_g0_norm_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "diag_vmae_g0_norm_s0",
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g0_norm_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "diag_vmae_g0_norm_s2",
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g1_raw_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "diag_vmae_g1_raw_s1",
+    "no_norm": true,
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g2_noage_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "diag_vmae_g2_noage_s0",
+    "agent_feats": "looming-minus:log_age",
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g2_noage_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "diag_vmae_g2_noage_s2",
+    "agent_feats": "looming-minus:log_age",
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g3_noage_drop_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "diag_vmae_g3_noage_drop_s1",
+    "agent_feats": "looming-minus:log_age",
+    "agent_drop": 0.2,
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g4_noage_drop_k8_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "diag_vmae_g4_noage_drop_k8_s0",
+    "agent_feats": "looming-minus:log_age",
+    "agent_drop": 0.2,
+    "max_agents": 8,
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g4_noage_drop_k8_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "diag_vmae_g4_noage_drop_k8_s2",
+    "agent_feats": "looming-minus:log_age",
+    "agent_drop": 0.2,
+    "max_agents": 8,
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g5_noage_k8_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "diag_vmae_g5_noage_k8_s1",
+    "agent_feats": "looming-minus:log_age",
+    "max_agents": 8,
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g6_noagents_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "diag_vmae_g6_noagents_s0",
+    "inputs": "video,ego",
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g6_noagents_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "diag_vmae_g6_noagents_s2",
+    "inputs": "video,ego",
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g7_b1_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "diag_vmae_g7_b1_s1",
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  }
+ ],
+ "gpu1": [
+  {
+   "name": "diag_vmae_g0_norm_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "diag_vmae_g0_norm_s1",
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g1_raw_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "diag_vmae_g1_raw_s0",
+    "no_norm": true,
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g1_raw_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "diag_vmae_g1_raw_s2",
+    "no_norm": true,
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g2_noage_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "diag_vmae_g2_noage_s1",
+    "agent_feats": "looming-minus:log_age",
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g3_noage_drop_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "diag_vmae_g3_noage_drop_s0",
+    "agent_feats": "looming-minus:log_age",
+    "agent_drop": 0.2,
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g3_noage_drop_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "diag_vmae_g3_noage_drop_s2",
+    "agent_feats": "looming-minus:log_age",
+    "agent_drop": 0.2,
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g4_noage_drop_k8_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "diag_vmae_g4_noage_drop_k8_s1",
+    "agent_feats": "looming-minus:log_age",
+    "agent_drop": 0.2,
+    "max_agents": 8,
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g5_noage_k8_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "diag_vmae_g5_noage_k8_s0",
+    "agent_feats": "looming-minus:log_age",
+    "max_agents": 8,
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g5_noage_k8_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "diag_vmae_g5_noage_k8_s2",
+    "agent_feats": "looming-minus:log_age",
+    "max_agents": 8,
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g6_noagents_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "diag_vmae_g6_noagents_s1",
+    "inputs": "video,ego",
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g7_b1_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "diag_vmae_g7_b1_s0",
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  },
+  {
+   "name": "diag_vmae_g7_b1_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "diag_vmae_g7_b1_s2",
+    "set_tag": "_vmae"
+   },
+   "hours": 1.0
+  }
+ ]
+}

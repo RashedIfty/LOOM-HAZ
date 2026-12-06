@@ -1,0 +1,2 @@
+{"session_hours": 1.5, "pip": ["av", "decord"],
+ "gpu0": [{"name": "decode", "script": "pilots/pilot_decode.py", "args": {"tag": "a"}, "hours": 1.0}]}

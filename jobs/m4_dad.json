@@ -1,0 +1,294 @@
+{
+ "session_hours": 5.0,
+ "resume_glob": "runs/**",
+ "pip": [],
+ "gpu0": [
+  {
+   "name": "m4_dad_loomhaz_mem10_s0",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 0,
+    "run": "m4_dad_loomhaz_mem10_s0",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_dad_loomhaz_mem10_s2",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 2,
+    "run": "m4_dad_loomhaz_mem10_s2",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_dad_b1_probe_mem10_s1",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 1,
+    "run": "m4_dad_b1_probe_mem10_s1",
+    "protocol": "dad",
+    "method": "b1_probe",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_dad_b3_top_mem10_s0",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 0,
+    "run": "m4_dad_b3_top_mem10_s0",
+    "protocol": "dad",
+    "method": "b3_top",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_dad_b3_top_mem10_s2",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 2,
+    "run": "m4_dad_b3_top_mem10_s2",
+    "protocol": "dad",
+    "method": "b3_top",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_dad_b4_riskprop_mem10_s1",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 1,
+    "run": "m4_dad_b4_riskprop_mem10_s1",
+    "protocol": "dad",
+    "method": "b4_riskprop",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_dad_b6_flara_mem10_s0",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 0,
+    "run": "m4_dad_b6_flara_mem10_s0",
+    "protocol": "dad",
+    "method": "b6_flara",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_dad_b6_flara_mem10_s2",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 2,
+    "run": "m4_dad_b6_flara_mem10_s2",
+    "protocol": "dad",
+    "method": "b6_flara",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_x_dad_ccd_loomhaz_mem10_s1",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 1,
+    "run": "m4_x_dad_ccd_loomhaz_mem10_s1",
+    "protocol": "cross",
+    "train_set": "dad",
+    "eval_set": "ccd",
+    "method": "loomhaz",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_x_dad_ccd_b1_probe_mem10_s0",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 0,
+    "run": "m4_x_dad_ccd_b1_probe_mem10_s0",
+    "protocol": "cross",
+    "train_set": "dad",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_x_dad_ccd_b1_probe_mem10_s2",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 2,
+    "run": "m4_x_dad_ccd_b1_probe_mem10_s2",
+    "protocol": "cross",
+    "train_set": "dad",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "memory": 10
+   }
+  }
+ ],
+ "gpu1": [
+  {
+   "name": "m4_dad_loomhaz_mem10_s1",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 1,
+    "run": "m4_dad_loomhaz_mem10_s1",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_dad_b1_probe_mem10_s0",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 0,
+    "run": "m4_dad_b1_probe_mem10_s0",
+    "protocol": "dad",
+    "method": "b1_probe",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_dad_b1_probe_mem10_s2",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 2,
+    "run": "m4_dad_b1_probe_mem10_s2",
+    "protocol": "dad",
+    "method": "b1_probe",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_dad_b3_top_mem10_s1",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 1,
+    "run": "m4_dad_b3_top_mem10_s1",
+    "protocol": "dad",
+    "method": "b3_top",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_dad_b4_riskprop_mem10_s0",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 0,
+    "run": "m4_dad_b4_riskprop_mem10_s0",
+    "protocol": "dad",
+    "method": "b4_riskprop",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_dad_b4_riskprop_mem10_s2",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 2,
+    "run": "m4_dad_b4_riskprop_mem10_s2",
+    "protocol": "dad",
+    "method": "b4_riskprop",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_dad_b6_flara_mem10_s1",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 1,
+    "run": "m4_dad_b6_flara_mem10_s1",
+    "protocol": "dad",
+    "method": "b6_flara",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_x_dad_ccd_loomhaz_mem10_s0",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 0,
+    "run": "m4_x_dad_ccd_loomhaz_mem10_s0",
+    "protocol": "cross",
+    "train_set": "dad",
+    "eval_set": "ccd",
+    "method": "loomhaz",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_x_dad_ccd_loomhaz_mem10_s2",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 2,
+    "run": "m4_x_dad_ccd_loomhaz_mem10_s2",
+    "protocol": "cross",
+    "train_set": "dad",
+    "eval_set": "ccd",
+    "method": "loomhaz",
+    "memory": 10
+   }
+  },
+  {
+   "name": "m4_x_dad_ccd_b1_probe_mem10_s1",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "seed": 1,
+    "run": "m4_x_dad_ccd_b1_probe_mem10_s1",
+    "protocol": "cross",
+    "train_set": "dad",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "memory": 10
+   }
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "session_hours": 4.9,
+ "resume_glob": "runs/**",
+ "pip": [
+  "av"
+ ],
+ "gpu0": [
+  {
+   "name": "ft_nexar_full_loomhaz_notd_s0",
+   "script": "finetune.py",
+   "hours": 2.3,
+   "args": {
+    "data": "/kaggle/input",
+    "method": "loomhaz",
+    "protocol": "nexar_full",
+    "seed": 0,
+    "epochs": 2,
+    "per_epoch": 8000,
+    "bs": 8,
+    "run": "ft_nexar_full_loomhaz_notd_s0",
+    "td": 0
+   }
+  },
+  {
+   "name": "ft_nexar_full_loomhaz_pooled_s0",
+   "script": "finetune.py",
+   "hours": 2.3,
+   "args": {
+    "data": "/kaggle/input",
+    "method": "loomhaz",
+    "protocol": "nexar_full",
+    "seed": 0,
+    "epochs": 2,
+    "per_epoch": 8000,
+    "bs": 8,
+    "run": "ft_nexar_full_loomhaz_pooled_s0",
+    "no_decomposed": true
+   }
+  }
+ ],
+ "gpu1": [
+  {
+   "name": "ft_nexar_full_b3_top_s0",
+   "script": "finetune.py",
+   "hours": 2.3,
+   "args": {
+    "data": "/kaggle/input",
+    "method": "b3_top",
+    "protocol": "nexar_full",
+    "seed": 0,
+    "epochs": 2,
+    "per_epoch": 8000,
+    "bs": 8,
+    "run": "ft_nexar_full_b3_top_s0"
+   }
+  },
+  {
+   "name": "ft_nexar_full_b3_top_s1",
+   "script": "finetune.py",
+   "hours": 2.3,
+   "args": {
+    "data": "/kaggle/input",
+    "method": "b3_top",
+    "protocol": "nexar_full",
+    "seed": 1,
+    "epochs": 2,
+    "per_epoch": 8000,
+    "bs": 8,
+    "run": "ft_nexar_full_b3_top_s1"
+   }
+  }
+ ]
+}

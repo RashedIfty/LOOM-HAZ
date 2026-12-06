@@ -1,0 +1,2 @@
+{"session_hours": 2.0, "pip": ["ultralytics", "lap>=0.5.12", "av"],
+ "gpu0": [{"name": "bench", "script": "bench_latency.py", "args": {"n_clips": 6}, "hours": 1.5}]}

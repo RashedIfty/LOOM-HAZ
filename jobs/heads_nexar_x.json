@@ -1,0 +1,758 @@
+{
+ "session_hours": 5.0,
+ "resume_glob": "runs/**",
+ "pip": [],
+ "gpu0": [
+  {
+   "name": "mx_nfull_loomhaz_base_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_nfull_loomhaz_base_s0",
+    "set_tag": "_x",
+    "tok_source": "base"
+   }
+  },
+  {
+   "name": "mx_nfull_loomhaz_crop_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_nfull_loomhaz_crop_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_nfull_loomhaz_roi_crop_pos_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_nfull_loomhaz_roi_crop_pos_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "mx_nfull_b4_crop_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "mx_nfull_b4_crop_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_nfull_b3_crop_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b3_top",
+    "seed": 0,
+    "run": "mx_nfull_b3_crop_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_nfull_loomhaz_roi_s1",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "mx_nfull_loomhaz_roi_s1",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true
+   }
+  },
+  {
+   "name": "mx_nfull_loomhaz_roi_crop_s1",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "mx_nfull_loomhaz_roi_crop_s1",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_nfull_b1_crop_s1",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "mx_nfull_b1_crop_s1",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_nfull_b2_roi_crop_s1",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b2_dsa",
+    "seed": 1,
+    "run": "mx_nfull_b2_roi_crop_s1",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_nfull_loomhaz_base_s2",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "mx_nfull_loomhaz_base_s2",
+    "set_tag": "_x",
+    "tok_source": "base"
+   }
+  },
+  {
+   "name": "mx_nfull_loomhaz_crop_s2",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "mx_nfull_loomhaz_crop_s2",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_nfull_loomhaz_roi_crop_pos_s2",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "mx_nfull_loomhaz_roi_crop_pos_s2",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "mx_nfull_b4_crop_s2",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b4_riskprop",
+    "seed": 2,
+    "run": "mx_nfull_b4_crop_s2",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_nfull_b3_crop_s2",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b3_top",
+    "seed": 2,
+    "run": "mx_nfull_b3_crop_s2",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_ncv_loomhaz_roi_crop_pos_f0_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 0,
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_ncv_loomhaz_roi_crop_pos_f0_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "mx_ncv_b4_crop_f0_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 0,
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "mx_ncv_b4_crop_f0_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_ncv_loomhaz_roi_crop_pos_f1_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 1,
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_ncv_loomhaz_roi_crop_pos_f1_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "mx_ncv_b4_crop_f1_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 1,
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "mx_ncv_b4_crop_f1_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_ncv_loomhaz_roi_crop_pos_f2_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 2,
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_ncv_loomhaz_roi_crop_pos_f2_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "mx_ncv_b4_crop_f2_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 2,
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "mx_ncv_b4_crop_f2_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_ncv_loomhaz_roi_crop_pos_f3_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 3,
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_ncv_loomhaz_roi_crop_pos_f3_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "mx_ncv_b4_crop_f3_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 3,
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "mx_ncv_b4_crop_f3_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_ncv_loomhaz_roi_crop_pos_f4_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 4,
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_ncv_loomhaz_roi_crop_pos_f4_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "mx_ncv_b4_crop_f4_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 4,
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "mx_ncv_b4_crop_f4_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  }
+ ],
+ "gpu1": [
+  {
+   "name": "mx_nfull_loomhaz_roi_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_nfull_loomhaz_roi_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true
+   }
+  },
+  {
+   "name": "mx_nfull_loomhaz_roi_crop_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_nfull_loomhaz_roi_crop_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_nfull_b1_crop_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "mx_nfull_b1_crop_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_nfull_b2_roi_crop_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b2_dsa",
+    "seed": 0,
+    "run": "mx_nfull_b2_roi_crop_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_nfull_loomhaz_base_s1",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "mx_nfull_loomhaz_base_s1",
+    "set_tag": "_x",
+    "tok_source": "base"
+   }
+  },
+  {
+   "name": "mx_nfull_loomhaz_crop_s1",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "mx_nfull_loomhaz_crop_s1",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_nfull_loomhaz_roi_crop_pos_s1",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "mx_nfull_loomhaz_roi_crop_pos_s1",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "mx_nfull_b4_crop_s1",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b4_riskprop",
+    "seed": 1,
+    "run": "mx_nfull_b4_crop_s1",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_nfull_b3_crop_s1",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b3_top",
+    "seed": 1,
+    "run": "mx_nfull_b3_crop_s1",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_nfull_loomhaz_roi_s2",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "mx_nfull_loomhaz_roi_s2",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true
+   }
+  },
+  {
+   "name": "mx_nfull_loomhaz_roi_crop_s2",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "mx_nfull_loomhaz_roi_crop_s2",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_nfull_b1_crop_s2",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "mx_nfull_b1_crop_s2",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_nfull_b2_roi_crop_s2",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b2_dsa",
+    "seed": 2,
+    "run": "mx_nfull_b2_roi_crop_s2",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_ncv_loomhaz_roi_crop_f0_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 0,
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_ncv_loomhaz_roi_crop_f0_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_ncv_b1_crop_f0_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 0,
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "mx_ncv_b1_crop_f0_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_ncv_loomhaz_roi_crop_f1_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 1,
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_ncv_loomhaz_roi_crop_f1_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_ncv_b1_crop_f1_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 1,
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "mx_ncv_b1_crop_f1_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_ncv_loomhaz_roi_crop_f2_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 2,
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_ncv_loomhaz_roi_crop_f2_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_ncv_b1_crop_f2_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 2,
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "mx_ncv_b1_crop_f2_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_ncv_loomhaz_roi_crop_f3_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 3,
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_ncv_loomhaz_roi_crop_f3_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_ncv_b1_crop_f3_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 3,
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "mx_ncv_b1_crop_f3_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_ncv_loomhaz_roi_crop_f4_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 4,
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_ncv_loomhaz_roi_crop_f4_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "roi": true,
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_ncv_b1_crop_f4_s0",
+   "script": "train_head.py",
+   "hours": 0.7,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "fold": 4,
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "mx_ncv_b1_crop_f4_s0",
+    "set_tag": "_x",
+    "tok_source": "base",
+    "crop": "crop"
+   }
+  }
+ ]
+}

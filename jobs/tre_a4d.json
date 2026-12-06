@@ -1,0 +1,67 @@
+{
+ "session_hours": 4.7,
+ "resume_glob": "runs/**",
+ "pip": [
+  "av"
+ ],
+ "gpu0": [
+  {
+   "name": "ft_nexar_full_badas_h3_s0",
+   "script": "finetune.py",
+   "hours": 4.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "head": "badas",
+    "pool": "full",
+    "train_blocks": 24,
+    "lr_bb": 1e-05,
+    "lr_head": 0.0001,
+    "wd": 0.0001,
+    "cosine": true,
+    "clip_norm": 5.0,
+    "aug": true,
+    "no_ckpt": true,
+    "td": 0,
+    "epochs": 2,
+    "per_epoch": 8000,
+    "bs": 8,
+    "h_b": 3.0,
+    "tta_speeds": "1,1.5,2",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "ft_nexar_full_badas_h3_s0"
+   }
+  }
+ ],
+ "gpu1": [
+  {
+   "name": "ft_nexar_full_badas_h3_s1",
+   "script": "finetune.py",
+   "hours": 4.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "head": "badas",
+    "pool": "full",
+    "train_blocks": 24,
+    "lr_bb": 1e-05,
+    "lr_head": 0.0001,
+    "wd": 0.0001,
+    "cosine": true,
+    "clip_norm": 5.0,
+    "aug": true,
+    "no_ckpt": true,
+    "td": 0,
+    "epochs": 2,
+    "per_epoch": 8000,
+    "bs": 8,
+    "h_b": 3.0,
+    "tta_speeds": "1,1.5,2",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "ft_nexar_full_badas_h3_s1"
+   }
+  }
+ ]
+}

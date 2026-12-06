@@ -1,0 +1,2 @@
+{"session_hours": 1.5, "pip": ["av"],
+ "gpu0": [{"name": "predictor", "script": "pilots/pilot_predictor.py", "args": {"n_clips": 12}, "hours": 1.0}]}

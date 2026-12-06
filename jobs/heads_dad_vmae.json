@@ -1,0 +1,330 @@
+{
+ "session_hours": 11.5,
+ "resume_glob": "runs/**",
+ "pip": [],
+ "gpu0": [
+  {
+   "name": "dadvmae_loomhaz_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 0,
+    "set_tag": "_vmae",
+    "run": "dadvmae_loomhaz_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_loomhaz_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 2,
+    "set_tag": "_vmae",
+    "run": "dadvmae_loomhaz_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_b1_probe_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "b1_probe",
+    "seed": 1,
+    "set_tag": "_vmae",
+    "run": "dadvmae_b1_probe_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_b2_dsa_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "b2_dsa",
+    "seed": 0,
+    "set_tag": "_vmae",
+    "run": "dadvmae_b2_dsa_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_b2_dsa_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "b2_dsa",
+    "seed": 2,
+    "set_tag": "_vmae",
+    "run": "dadvmae_b2_dsa_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_b3_top_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "b3_top",
+    "seed": 1,
+    "set_tag": "_vmae",
+    "run": "dadvmae_b3_top_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_b4_riskprop_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "b4_riskprop",
+    "seed": 0,
+    "set_tag": "_vmae",
+    "run": "dadvmae_b4_riskprop_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_b4_riskprop_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "b4_riskprop",
+    "seed": 2,
+    "set_tag": "_vmae",
+    "run": "dadvmae_b4_riskprop_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_abl_no_agents_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 1,
+    "set_tag": "_vmae",
+    "inputs": "video,ego",
+    "run": "dadvmae_abl_no_agents_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_abl_no_td_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 0,
+    "set_tag": "_vmae",
+    "td": 0,
+    "run": "dadvmae_abl_no_td_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_abl_no_td_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 2,
+    "set_tag": "_vmae",
+    "td": 0,
+    "run": "dadvmae_abl_no_td_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_abl_pooled_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 1,
+    "set_tag": "_vmae",
+    "no_decomposed": true,
+    "run": "dadvmae_abl_pooled_s1"
+   },
+   "hours": 1.5
+  }
+ ],
+ "gpu1": [
+  {
+   "name": "dadvmae_loomhaz_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 1,
+    "set_tag": "_vmae",
+    "run": "dadvmae_loomhaz_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_b1_probe_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "b1_probe",
+    "seed": 0,
+    "set_tag": "_vmae",
+    "run": "dadvmae_b1_probe_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_b1_probe_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "b1_probe",
+    "seed": 2,
+    "set_tag": "_vmae",
+    "run": "dadvmae_b1_probe_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_b2_dsa_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "b2_dsa",
+    "seed": 1,
+    "set_tag": "_vmae",
+    "run": "dadvmae_b2_dsa_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_b3_top_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "b3_top",
+    "seed": 0,
+    "set_tag": "_vmae",
+    "run": "dadvmae_b3_top_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_b3_top_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "b3_top",
+    "seed": 2,
+    "set_tag": "_vmae",
+    "run": "dadvmae_b3_top_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_b4_riskprop_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "b4_riskprop",
+    "seed": 1,
+    "set_tag": "_vmae",
+    "run": "dadvmae_b4_riskprop_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_abl_no_agents_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 0,
+    "set_tag": "_vmae",
+    "inputs": "video,ego",
+    "run": "dadvmae_abl_no_agents_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_abl_no_agents_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 2,
+    "set_tag": "_vmae",
+    "inputs": "video,ego",
+    "run": "dadvmae_abl_no_agents_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_abl_no_td_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 1,
+    "set_tag": "_vmae",
+    "td": 0,
+    "run": "dadvmae_abl_no_td_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_abl_pooled_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 0,
+    "set_tag": "_vmae",
+    "no_decomposed": true,
+    "run": "dadvmae_abl_pooled_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "dadvmae_abl_pooled_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "method": "loomhaz",
+    "seed": 2,
+    "set_tag": "_vmae",
+    "no_decomposed": true,
+    "run": "dadvmae_abl_pooled_s2"
+   },
+   "hours": 1.5
+  }
+ ]
+}

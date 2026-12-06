@@ -1,0 +1,2 @@
+{"session_hours": 2.5, "pip": ["ultralytics", "lap>=0.5.12"],
+ "gpu0": [{"name": "tracks", "script": "pilots/pilot_tracks.py", "args": {"n": 20}, "hours": 2.0}]}

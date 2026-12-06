@@ -1,0 +1,5 @@
+{"session_hours": 9.5, "pip": ["ultralytics", "lap>=0.5.12", "av"],
+ "gpu0": [{"name": "ntrain_s0", "script": "preprocess.py", "args": {"dataset": "nexar_train", "shard": 0, "n_shards": 2, "precision": "autocast", "save_frames": true}, "hours": 6.8},
+          {"name": "ntest_s0", "script": "preprocess.py", "args": {"dataset": "nexar_test", "shard": 0, "n_shards": 2, "precision": "autocast"}, "hours": 2.0}],
+ "gpu1": [{"name": "ntrain_s1", "script": "preprocess.py", "args": {"dataset": "nexar_train", "shard": 1, "n_shards": 2, "precision": "autocast", "save_frames": true}, "hours": 6.8},
+          {"name": "ntest_s1", "script": "preprocess.py", "args": {"dataset": "nexar_test", "shard": 1, "n_shards": 2, "precision": "autocast"}, "hours": 2.0}]}

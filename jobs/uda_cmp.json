@@ -1,0 +1,993 @@
+{
+ "session_hours": 6.0,
+ "resume_glob": "runs/**",
+ "pip": [],
+ "gpu0": [
+  {
+   "name": "udacmp_d2c_b1_none_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "udacmp_d2c_b1_none_s0"
+   }
+  },
+  {
+   "name": "udacmp_d2c_b1_ent_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "udacmp_d2c_b1_ent_s0",
+    "uda_set": "ccd",
+    "uda_mode": "ent",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b1_dann_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "udacmp_d2c_b1_dann_s0",
+    "uda_set": "ccd",
+    "uda_mode": "dann",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b4_tc_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "udacmp_d2c_b4_tc_s0",
+    "uda_set": "ccd",
+    "uda_mode": "tc",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b4_coral_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "udacmp_d2c_b4_coral_s0",
+    "uda_set": "ccd",
+    "uda_mode": "coral",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b1_none_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "udacmp_c2d_b1_none_s0"
+   }
+  },
+  {
+   "name": "udacmp_c2d_b1_ent_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "udacmp_c2d_b1_ent_s0",
+    "uda_set": "dad_x",
+    "uda_mode": "ent",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b1_dann_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "udacmp_c2d_b1_dann_s0",
+    "uda_set": "dad_x",
+    "uda_mode": "dann",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b4_tc_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "udacmp_c2d_b4_tc_s0",
+    "uda_set": "dad_x",
+    "uda_mode": "tc",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b4_coral_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "udacmp_c2d_b4_coral_s0",
+    "uda_set": "dad_x",
+    "uda_mode": "coral",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b1_none_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "udacmp_d2c_b1_none_s1"
+   }
+  },
+  {
+   "name": "udacmp_d2c_b1_ent_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "udacmp_d2c_b1_ent_s1",
+    "uda_set": "ccd",
+    "uda_mode": "ent",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b1_dann_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "udacmp_d2c_b1_dann_s1",
+    "uda_set": "ccd",
+    "uda_mode": "dann",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b4_tc_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "seed": 1,
+    "run": "udacmp_d2c_b4_tc_s1",
+    "uda_set": "ccd",
+    "uda_mode": "tc",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b4_coral_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "seed": 1,
+    "run": "udacmp_d2c_b4_coral_s1",
+    "uda_set": "ccd",
+    "uda_mode": "coral",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b1_none_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "udacmp_c2d_b1_none_s1"
+   }
+  },
+  {
+   "name": "udacmp_c2d_b1_ent_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "udacmp_c2d_b1_ent_s1",
+    "uda_set": "dad_x",
+    "uda_mode": "ent",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b1_dann_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "udacmp_c2d_b1_dann_s1",
+    "uda_set": "dad_x",
+    "uda_mode": "dann",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b4_tc_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b4_riskprop",
+    "seed": 1,
+    "run": "udacmp_c2d_b4_tc_s1",
+    "uda_set": "dad_x",
+    "uda_mode": "tc",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b4_coral_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b4_riskprop",
+    "seed": 1,
+    "run": "udacmp_c2d_b4_coral_s1",
+    "uda_set": "dad_x",
+    "uda_mode": "coral",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b1_none_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "udacmp_d2c_b1_none_s2"
+   }
+  },
+  {
+   "name": "udacmp_d2c_b1_ent_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "udacmp_d2c_b1_ent_s2",
+    "uda_set": "ccd",
+    "uda_mode": "ent",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b1_dann_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "udacmp_d2c_b1_dann_s2",
+    "uda_set": "ccd",
+    "uda_mode": "dann",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b4_tc_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "seed": 2,
+    "run": "udacmp_d2c_b4_tc_s2",
+    "uda_set": "ccd",
+    "uda_mode": "tc",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b4_coral_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "seed": 2,
+    "run": "udacmp_d2c_b4_coral_s2",
+    "uda_set": "ccd",
+    "uda_mode": "coral",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b1_none_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "udacmp_c2d_b1_none_s2"
+   }
+  },
+  {
+   "name": "udacmp_c2d_b1_ent_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "udacmp_c2d_b1_ent_s2",
+    "uda_set": "dad_x",
+    "uda_mode": "ent",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b1_dann_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "udacmp_c2d_b1_dann_s2",
+    "uda_set": "dad_x",
+    "uda_mode": "dann",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b4_tc_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b4_riskprop",
+    "seed": 2,
+    "run": "udacmp_c2d_b4_tc_s2",
+    "uda_set": "dad_x",
+    "uda_mode": "tc",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b4_coral_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b4_riskprop",
+    "seed": 2,
+    "run": "udacmp_c2d_b4_coral_s2",
+    "uda_set": "dad_x",
+    "uda_mode": "coral",
+    "uda_tmax": 3.0
+   }
+  }
+ ],
+ "gpu1": [
+  {
+   "name": "udacmp_d2c_b1_tc_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "udacmp_d2c_b1_tc_s0",
+    "uda_set": "ccd",
+    "uda_mode": "tc",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b1_coral_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "udacmp_d2c_b1_coral_s0",
+    "uda_set": "ccd",
+    "uda_mode": "coral",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b4_none_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "udacmp_d2c_b4_none_s0"
+   }
+  },
+  {
+   "name": "udacmp_d2c_b4_ent_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "udacmp_d2c_b4_ent_s0",
+    "uda_set": "ccd",
+    "uda_mode": "ent",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b4_dann_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "udacmp_d2c_b4_dann_s0",
+    "uda_set": "ccd",
+    "uda_mode": "dann",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b1_tc_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "udacmp_c2d_b1_tc_s0",
+    "uda_set": "dad_x",
+    "uda_mode": "tc",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b1_coral_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "udacmp_c2d_b1_coral_s0",
+    "uda_set": "dad_x",
+    "uda_mode": "coral",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b4_none_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "udacmp_c2d_b4_none_s0"
+   }
+  },
+  {
+   "name": "udacmp_c2d_b4_ent_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "udacmp_c2d_b4_ent_s0",
+    "uda_set": "dad_x",
+    "uda_mode": "ent",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b4_dann_s0",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "udacmp_c2d_b4_dann_s0",
+    "uda_set": "dad_x",
+    "uda_mode": "dann",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b1_tc_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "udacmp_d2c_b1_tc_s1",
+    "uda_set": "ccd",
+    "uda_mode": "tc",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b1_coral_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "udacmp_d2c_b1_coral_s1",
+    "uda_set": "ccd",
+    "uda_mode": "coral",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b4_none_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "seed": 1,
+    "run": "udacmp_d2c_b4_none_s1"
+   }
+  },
+  {
+   "name": "udacmp_d2c_b4_ent_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "seed": 1,
+    "run": "udacmp_d2c_b4_ent_s1",
+    "uda_set": "ccd",
+    "uda_mode": "ent",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b4_dann_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "seed": 1,
+    "run": "udacmp_d2c_b4_dann_s1",
+    "uda_set": "ccd",
+    "uda_mode": "dann",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b1_tc_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "udacmp_c2d_b1_tc_s1",
+    "uda_set": "dad_x",
+    "uda_mode": "tc",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b1_coral_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "udacmp_c2d_b1_coral_s1",
+    "uda_set": "dad_x",
+    "uda_mode": "coral",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b4_none_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b4_riskprop",
+    "seed": 1,
+    "run": "udacmp_c2d_b4_none_s1"
+   }
+  },
+  {
+   "name": "udacmp_c2d_b4_ent_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b4_riskprop",
+    "seed": 1,
+    "run": "udacmp_c2d_b4_ent_s1",
+    "uda_set": "dad_x",
+    "uda_mode": "ent",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b4_dann_s1",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b4_riskprop",
+    "seed": 1,
+    "run": "udacmp_c2d_b4_dann_s1",
+    "uda_set": "dad_x",
+    "uda_mode": "dann",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b1_tc_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "udacmp_d2c_b1_tc_s2",
+    "uda_set": "ccd",
+    "uda_mode": "tc",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b1_coral_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "udacmp_d2c_b1_coral_s2",
+    "uda_set": "ccd",
+    "uda_mode": "coral",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b4_none_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "seed": 2,
+    "run": "udacmp_d2c_b4_none_s2"
+   }
+  },
+  {
+   "name": "udacmp_d2c_b4_ent_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "seed": 2,
+    "run": "udacmp_d2c_b4_ent_s2",
+    "uda_set": "ccd",
+    "uda_mode": "ent",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_d2c_b4_dann_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "seed": 2,
+    "run": "udacmp_d2c_b4_dann_s2",
+    "uda_set": "ccd",
+    "uda_mode": "dann",
+    "uda_tmax": 2.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b1_tc_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "udacmp_c2d_b1_tc_s2",
+    "uda_set": "dad_x",
+    "uda_mode": "tc",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b1_coral_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "udacmp_c2d_b1_coral_s2",
+    "uda_set": "dad_x",
+    "uda_mode": "coral",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b4_none_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b4_riskprop",
+    "seed": 2,
+    "run": "udacmp_c2d_b4_none_s2"
+   }
+  },
+  {
+   "name": "udacmp_c2d_b4_ent_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b4_riskprop",
+    "seed": 2,
+    "run": "udacmp_c2d_b4_ent_s2",
+    "uda_set": "dad_x",
+    "uda_mode": "ent",
+    "uda_tmax": 3.0
+   }
+  },
+  {
+   "name": "udacmp_c2d_b4_dann_s2",
+   "script": "train_head.py",
+   "hours": 0.6,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "ccd",
+    "eval_set": "dad_x",
+    "method": "b4_riskprop",
+    "seed": 2,
+    "run": "udacmp_c2d_b4_dann_s2",
+    "uda_set": "dad_x",
+    "uda_mode": "dann",
+    "uda_tmax": 3.0
+   }
+  }
+ ]
+}

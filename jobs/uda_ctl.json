@@ -1,0 +1,291 @@
+{
+ "session_hours": 11.5,
+ "resume_glob": "runs/**",
+ "pip": [],
+ "gpu0": [
+  {
+   "name": "udactl_d2c_b1_s0",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "udactl_d2c_b1_s0"
+   }
+  },
+  {
+   "name": "udactl_d2c_b1_uda_t2_s0",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "uda_set": "ccd",
+    "uda_tmax": 2.0,
+    "seed": 0,
+    "run": "udactl_d2c_b1_uda_t2_s0"
+   }
+  },
+  {
+   "name": "udactl_d2c_loomhaz_uda_t2_s0",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "loomhaz",
+    "uda_set": "ccd",
+    "uda_tmax": 2.0,
+    "seed": 0,
+    "run": "udactl_d2c_loomhaz_uda_t2_s0"
+   }
+  },
+  {
+   "name": "udactl_d2c_b1_s1",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "udactl_d2c_b1_s1"
+   }
+  },
+  {
+   "name": "udactl_d2c_b1_uda_t2_s1",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "uda_set": "ccd",
+    "uda_tmax": 2.0,
+    "seed": 1,
+    "run": "udactl_d2c_b1_uda_t2_s1"
+   }
+  },
+  {
+   "name": "udactl_d2c_loomhaz_uda_t2_s1",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "loomhaz",
+    "uda_set": "ccd",
+    "uda_tmax": 2.0,
+    "seed": 1,
+    "run": "udactl_d2c_loomhaz_uda_t2_s1"
+   }
+  },
+  {
+   "name": "udactl_d2c_b1_s2",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "udactl_d2c_b1_s2"
+   }
+  },
+  {
+   "name": "udactl_d2c_b1_uda_t2_s2",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "uda_set": "ccd",
+    "uda_tmax": 2.0,
+    "seed": 2,
+    "run": "udactl_d2c_b1_uda_t2_s2"
+   }
+  },
+  {
+   "name": "udactl_d2c_loomhaz_uda_t2_s2",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "loomhaz",
+    "uda_set": "ccd",
+    "uda_tmax": 2.0,
+    "seed": 2,
+    "run": "udactl_d2c_loomhaz_uda_t2_s2"
+   }
+  }
+ ],
+ "gpu1": [
+  {
+   "name": "udactl_d2c_b1_uda_s0",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "uda_set": "ccd",
+    "seed": 0,
+    "run": "udactl_d2c_b1_uda_s0"
+   }
+  },
+  {
+   "name": "udactl_d2c_b4_uda_t2_s0",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "uda_set": "ccd",
+    "uda_tmax": 2.0,
+    "seed": 0,
+    "run": "udactl_d2c_b4_uda_t2_s0"
+   }
+  },
+  {
+   "name": "udactl_d2c_hy1_uda_t2_s0",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "loomhaz",
+    "inc_bce": 1.0,
+    "uda_set": "ccd",
+    "uda_tmax": 2.0,
+    "seed": 0,
+    "run": "udactl_d2c_hy1_uda_t2_s0"
+   }
+  },
+  {
+   "name": "udactl_d2c_b1_uda_s1",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "uda_set": "ccd",
+    "seed": 1,
+    "run": "udactl_d2c_b1_uda_s1"
+   }
+  },
+  {
+   "name": "udactl_d2c_b4_uda_t2_s1",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "uda_set": "ccd",
+    "uda_tmax": 2.0,
+    "seed": 1,
+    "run": "udactl_d2c_b4_uda_t2_s1"
+   }
+  },
+  {
+   "name": "udactl_d2c_hy1_uda_t2_s1",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "loomhaz",
+    "inc_bce": 1.0,
+    "uda_set": "ccd",
+    "uda_tmax": 2.0,
+    "seed": 1,
+    "run": "udactl_d2c_hy1_uda_t2_s1"
+   }
+  },
+  {
+   "name": "udactl_d2c_b1_uda_s2",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "uda_set": "ccd",
+    "seed": 2,
+    "run": "udactl_d2c_b1_uda_s2"
+   }
+  },
+  {
+   "name": "udactl_d2c_b4_uda_t2_s2",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "uda_set": "ccd",
+    "uda_tmax": 2.0,
+    "seed": 2,
+    "run": "udactl_d2c_b4_uda_t2_s2"
+   }
+  },
+  {
+   "name": "udactl_d2c_hy1_uda_t2_s2",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "cross",
+    "train_set": "dad_x",
+    "eval_set": "ccd",
+    "method": "loomhaz",
+    "inc_bce": 1.0,
+    "uda_set": "ccd",
+    "uda_tmax": 2.0,
+    "seed": 2,
+    "run": "udactl_d2c_hy1_uda_t2_s2"
+   }
+  }
+ ]
+}

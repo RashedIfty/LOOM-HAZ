@@ -1,0 +1,4 @@
+{"session_hours": 3.0, "pip": ["ultralytics", "lap>=0.5.12", "av"],
+ "gpu0": [{"name": "backbone", "script": "pilots/pilot_backbone.py", "args": {"n_windows": 16}, "hours": 1.5}],
+ "gpu1": [{"name": "pre_dad", "script": "preprocess.py", "args": {"dataset": "dad", "split": "train", "max_clips": 24, "precision": "autocast"}, "hours": 1.0},
+          {"name": "pre_ccd", "script": "preprocess.py", "args": {"dataset": "ccd", "split": "train", "max_clips": 12, "precision": "autocast"}, "hours": 0.7}]}

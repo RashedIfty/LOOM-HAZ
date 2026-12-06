@@ -1,0 +1,103 @@
+{
+ "session_hours": 10.0,
+ "resume_glob": "runs/**",
+ "pip": [
+  "av"
+ ],
+ "gpu0": [
+  {
+   "name": "ft_nexar_full_loomhaz_s2",
+   "script": "finetune.py",
+   "hours": 3.0,
+   "args": {
+    "data": "/kaggle/input",
+    "method": "loomhaz",
+    "protocol": "nexar_full",
+    "seed": 2,
+    "epochs": 2,
+    "per_epoch": 8000,
+    "bs": 8,
+    "run": "ft_nexar_full_loomhaz_s2"
+   }
+  },
+  {
+   "name": "ft_nexar_full_b4_riskprop_s0",
+   "script": "finetune.py",
+   "hours": 3.5,
+   "args": {
+    "data": "/kaggle/input",
+    "method": "b4_riskprop",
+    "protocol": "nexar_full",
+    "seed": 0,
+    "epochs": 2,
+    "per_epoch": 8000,
+    "bs": 8,
+    "run": "ft_nexar_full_b4_riskprop_s0"
+   }
+  },
+  {
+   "name": "ft_nexar_full_loomhaz_vo_s1",
+   "script": "finetune.py",
+   "hours": 3.0,
+   "args": {
+    "data": "/kaggle/input",
+    "method": "loomhaz",
+    "protocol": "nexar_full",
+    "seed": 1,
+    "epochs": 2,
+    "per_epoch": 8000,
+    "bs": 8,
+    "run": "ft_nexar_full_loomhaz_vo_s1",
+    "video_only": true
+   }
+  }
+ ],
+ "gpu1": [
+  {
+   "name": "ft_nexar_full_b1_probe_s2",
+   "script": "finetune.py",
+   "hours": 3.0,
+   "args": {
+    "data": "/kaggle/input",
+    "method": "b1_probe",
+    "protocol": "nexar_full",
+    "seed": 2,
+    "epochs": 2,
+    "per_epoch": 8000,
+    "bs": 8,
+    "run": "ft_nexar_full_b1_probe_s2"
+   }
+  },
+  {
+   "name": "ft_nexar_full_loomhaz_vo_s0",
+   "script": "finetune.py",
+   "hours": 3.0,
+   "args": {
+    "data": "/kaggle/input",
+    "method": "loomhaz",
+    "protocol": "nexar_full",
+    "seed": 0,
+    "epochs": 2,
+    "per_epoch": 8000,
+    "bs": 8,
+    "run": "ft_nexar_full_loomhaz_vo_s0",
+    "video_only": true
+   }
+  },
+  {
+   "name": "ft_nexar_full_b4_riskprop_s1",
+   "script": "finetune.py",
+   "hours": 3.5,
+   "args": {
+    "data": "/kaggle/input",
+    "method": "b4_riskprop",
+    "protocol": "nexar_full",
+    "seed": 1,
+    "epochs": 2,
+    "per_epoch": 8000,
+    "bs": 8,
+    "run": "ft_nexar_full_b4_riskprop_s1"
+   }
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "session_hours": 11.0,
+ "resume_glob": "runs/**",
+ "pip": [
+  "av"
+ ],
+ "both_first": true,
+ "both": [
+  {
+   "name": "rich_nexar_train",
+   "script": "surprise.py",
+   "hours": 4.5,
+   "args": {
+    "data": "/kaggle/input",
+    "set_name": "nexar_train",
+    "tmp": "/tmp/surp",
+    "bs": 8,
+    "no_surprise": true
+   }
+  },
+  {
+   "name": "rich_nexar_test",
+   "script": "surprise.py",
+   "hours": 1.2,
+   "args": {
+    "data": "/kaggle/input",
+    "set_name": "nexar_test",
+    "tmp": "/tmp/surp",
+    "bs": 8,
+    "no_surprise": true
+   }
+  }
+ ],
+ "gpu0": [
+  {
+   "name": "rich_nfull_b1_rich_s0",
+   "script": "train_head.py",
+   "hours": 1.2,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "rich_nfull_b1_rich_s0",
+    "tok_file": "/tmp/surp/{set}/rich.npy"
+   }
+  },
+  {
+   "name": "rich_nfull_b4_rich_s0",
+   "script": "train_head.py",
+   "hours": 1.2,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "rich_nfull_b4_rich_s0",
+    "tok_file": "/tmp/surp/{set}/rich.npy"
+   }
+  },
+  {
+   "name": "rich_nfull_loomhaz_rich_s1",
+   "script": "train_head.py",
+   "hours": 1.2,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "rich_nfull_loomhaz_rich_s1",
+    "tok_file": "/tmp/surp/{set}/rich.npy"
+   }
+  },
+  {
+   "name": "rich_nfull_b1_rich_s2",
+   "script": "train_head.py",
+   "hours": 1.2,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "rich_nfull_b1_rich_s2",
+    "tok_file": "/tmp/surp/{set}/rich.npy"
+   }
+  },
+  {
+   "name": "rich_nfull_b4_rich_s2",
+   "script": "train_head.py",
+   "hours": 1.2,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b4_riskprop",
+    "seed": 2,
+    "run": "rich_nfull_b4_rich_s2",
+    "tok_file": "/tmp/surp/{set}/rich.npy"
+   }
+  }
+ ],
+ "gpu1": [
+  {
+   "name": "rich_nfull_loomhaz_rich_s0",
+   "script": "train_head.py",
+   "hours": 1.2,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "rich_nfull_loomhaz_rich_s0",
+    "tok_file": "/tmp/surp/{set}/rich.npy"
+   }
+  },
+  {
+   "name": "rich_nfull_b1_rich_s1",
+   "script": "train_head.py",
+   "hours": 1.2,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "rich_nfull_b1_rich_s1",
+    "tok_file": "/tmp/surp/{set}/rich.npy"
+   }
+  },
+  {
+   "name": "rich_nfull_b4_rich_s1",
+   "script": "train_head.py",
+   "hours": 1.2,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b4_riskprop",
+    "seed": 1,
+    "run": "rich_nfull_b4_rich_s1",
+    "tok_file": "/tmp/surp/{set}/rich.npy"
+   }
+  },
+  {
+   "name": "rich_nfull_loomhaz_rich_s2",
+   "script": "train_head.py",
+   "hours": 1.2,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "rich_nfull_loomhaz_rich_s2",
+    "tok_file": "/tmp/surp/{set}/rich.npy"
+   }
+  }
+ ]
+}

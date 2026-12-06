@@ -1,0 +1,2 @@
+{"session_hours": 2.5, "pip": [],
+ "gpu0": [{"name": "backbone", "script": "pilots/pilot_backbone.py", "args": {"n_windows": 16}, "hours": 2.0}]}

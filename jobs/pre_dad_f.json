@@ -1,0 +1,38 @@
+{
+ "session_hours": 6.5,
+ "pip": [
+  "ultralytics",
+  "lap>=0.5.12",
+  "av"
+ ],
+ "gpu0": [
+  {
+   "name": "dadf_s0",
+   "script": "preprocess.py",
+   "hours": 6.0,
+   "args": {
+    "dataset": "dad",
+    "shard": 0,
+    "n_shards": 2,
+    "precision": "autocast",
+    "future": true,
+    "out_name": "dad_f"
+   }
+  }
+ ],
+ "gpu1": [
+  {
+   "name": "dadf_s1",
+   "script": "preprocess.py",
+   "hours": 6.0,
+   "args": {
+    "dataset": "dad",
+    "shard": 1,
+    "n_shards": 2,
+    "precision": "autocast",
+    "future": true,
+    "out_name": "dad_f"
+   }
+  }
+ ]
+}

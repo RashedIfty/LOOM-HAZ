@@ -1,0 +1,101 @@
+{
+ "session_hours": 9.0,
+ "resume_glob": "runs/**",
+ "pip": [
+  "av"
+ ],
+ "gpu0": [
+  {
+   "name": "ftd_loomhaz_s0",
+   "script": "finetune.py",
+   "hours": 2.6,
+   "args": {
+    "data": "/kaggle/input",
+    "method": "loomhaz",
+    "protocol": "dad",
+    "seed": 0,
+    "epochs": 3,
+    "per_epoch": 8000,
+    "bs": 8,
+    "run": "ft_dad_loomhaz_s0"
+   }
+  },
+  {
+   "name": "ftd_loomhaz_s1",
+   "script": "finetune.py",
+   "hours": 2.6,
+   "args": {
+    "data": "/kaggle/input",
+    "method": "loomhaz",
+    "protocol": "dad",
+    "seed": 1,
+    "epochs": 3,
+    "per_epoch": 8000,
+    "bs": 8,
+    "run": "ft_dad_loomhaz_s1"
+   }
+  },
+  {
+   "name": "ftd_loomhaz_s2",
+   "script": "finetune.py",
+   "hours": 2.6,
+   "args": {
+    "data": "/kaggle/input",
+    "method": "loomhaz",
+    "protocol": "dad",
+    "seed": 2,
+    "epochs": 3,
+    "per_epoch": 8000,
+    "bs": 8,
+    "run": "ft_dad_loomhaz_s2"
+   }
+  }
+ ],
+ "gpu1": [
+  {
+   "name": "ftd_b1_probe_s0",
+   "script": "finetune.py",
+   "hours": 2.6,
+   "args": {
+    "data": "/kaggle/input",
+    "method": "b1_probe",
+    "protocol": "dad",
+    "seed": 0,
+    "epochs": 3,
+    "per_epoch": 8000,
+    "bs": 8,
+    "run": "ft_dad_b1_probe_s0"
+   }
+  },
+  {
+   "name": "ftd_b1_probe_s1",
+   "script": "finetune.py",
+   "hours": 2.6,
+   "args": {
+    "data": "/kaggle/input",
+    "method": "b1_probe",
+    "protocol": "dad",
+    "seed": 1,
+    "epochs": 3,
+    "per_epoch": 8000,
+    "bs": 8,
+    "run": "ft_dad_b1_probe_s1"
+   }
+  },
+  {
+   "name": "ftd_b1_probe_s2",
+   "script": "finetune.py",
+   "hours": 2.6,
+   "args": {
+    "data": "/kaggle/input",
+    "method": "b1_probe",
+    "protocol": "dad",
+    "seed": 2,
+    "epochs": 3,
+    "per_epoch": 8000,
+    "bs": 8,
+    "run": "ft_dad_b1_probe_s2"
+   }
+  }
+ ]
+}

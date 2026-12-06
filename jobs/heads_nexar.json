@@ -1,0 +1,2127 @@
+{
+ "session_hours": 11.5,
+ "resume_glob": "runs/**",
+ "pip": [
+  "ultralytics",
+  "lap>=0.5.12",
+  "av"
+ ],
+ "gpu0": [
+  {
+   "name": "ncv_loomhaz_f0_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "run": "ncv_loomhaz_f0_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_loomhaz_f1_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "run": "ncv_loomhaz_f1_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_loomhaz_f2_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "run": "ncv_loomhaz_f2_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_loomhaz_f3_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 3,
+    "seed": 0,
+    "run": "ncv_loomhaz_f3_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_loomhaz_f4_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 4,
+    "seed": 0,
+    "run": "ncv_loomhaz_f4_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b1_probe_f0_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b1_probe",
+    "fold": 0,
+    "seed": 0,
+    "run": "ncv_b1_probe_f0_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b1_probe_f1_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b1_probe",
+    "fold": 1,
+    "seed": 0,
+    "run": "ncv_b1_probe_f1_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b1_probe_f2_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b1_probe",
+    "fold": 2,
+    "seed": 0,
+    "run": "ncv_b1_probe_f2_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b1_probe_f3_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b1_probe",
+    "fold": 3,
+    "seed": 0,
+    "run": "ncv_b1_probe_f3_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b1_probe_f4_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b1_probe",
+    "fold": 4,
+    "seed": 0,
+    "run": "ncv_b1_probe_f4_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b2_dsa_f0_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b2_dsa",
+    "fold": 0,
+    "seed": 0,
+    "run": "ncv_b2_dsa_f0_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b2_dsa_f1_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b2_dsa",
+    "fold": 1,
+    "seed": 0,
+    "run": "ncv_b2_dsa_f1_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b2_dsa_f2_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b2_dsa",
+    "fold": 2,
+    "seed": 0,
+    "run": "ncv_b2_dsa_f2_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b2_dsa_f3_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b2_dsa",
+    "fold": 3,
+    "seed": 0,
+    "run": "ncv_b2_dsa_f3_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b2_dsa_f4_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b2_dsa",
+    "fold": 4,
+    "seed": 0,
+    "run": "ncv_b2_dsa_f4_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b3_top_f0_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b3_top",
+    "fold": 0,
+    "seed": 0,
+    "run": "ncv_b3_top_f0_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b3_top_f1_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b3_top",
+    "fold": 1,
+    "seed": 0,
+    "run": "ncv_b3_top_f1_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b3_top_f2_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b3_top",
+    "fold": 2,
+    "seed": 0,
+    "run": "ncv_b3_top_f2_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b3_top_f3_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b3_top",
+    "fold": 3,
+    "seed": 0,
+    "run": "ncv_b3_top_f3_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b3_top_f4_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b3_top",
+    "fold": 4,
+    "seed": 0,
+    "run": "ncv_b3_top_f4_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b4_riskprop_f0_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b4_riskprop",
+    "fold": 0,
+    "seed": 0,
+    "run": "ncv_b4_riskprop_f0_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b4_riskprop_f1_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b4_riskprop",
+    "fold": 1,
+    "seed": 0,
+    "run": "ncv_b4_riskprop_f1_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b4_riskprop_f2_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b4_riskprop",
+    "fold": 2,
+    "seed": 0,
+    "run": "ncv_b4_riskprop_f2_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b4_riskprop_f3_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b4_riskprop",
+    "fold": 3,
+    "seed": 0,
+    "run": "ncv_b4_riskprop_f3_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b4_riskprop_f4_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b4_riskprop",
+    "fold": 4,
+    "seed": 0,
+    "run": "ncv_b4_riskprop_f4_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b5_preact_f0_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b5_preact",
+    "fold": 0,
+    "seed": 0,
+    "run": "ncv_b5_preact_f0_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b5_preact_f1_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b5_preact",
+    "fold": 1,
+    "seed": 0,
+    "run": "ncv_b5_preact_f1_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b5_preact_f2_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b5_preact",
+    "fold": 2,
+    "seed": 0,
+    "run": "ncv_b5_preact_f2_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b5_preact_f3_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b5_preact",
+    "fold": 3,
+    "seed": 0,
+    "run": "ncv_b5_preact_f3_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b5_preact_f4_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b5_preact",
+    "fold": 4,
+    "seed": 0,
+    "run": "ncv_b5_preact_f4_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b6_flara_f0_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b6_flara",
+    "fold": 0,
+    "seed": 0,
+    "run": "ncv_b6_flara_f0_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b6_flara_f1_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b6_flara",
+    "fold": 1,
+    "seed": 0,
+    "run": "ncv_b6_flara_f1_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b6_flara_f2_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b6_flara",
+    "fold": 2,
+    "seed": 0,
+    "run": "ncv_b6_flara_f2_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b6_flara_f3_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b6_flara",
+    "fold": 3,
+    "seed": 0,
+    "run": "ncv_b6_flara_f3_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b6_flara_f4_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b6_flara",
+    "fold": 4,
+    "seed": 0,
+    "run": "ncv_b6_flara_f4_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b7_dsta_f0_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b7_dsta",
+    "fold": 0,
+    "seed": 0,
+    "run": "ncv_b7_dsta_f0_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b7_dsta_f2_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b7_dsta",
+    "fold": 2,
+    "seed": 0,
+    "run": "ncv_b7_dsta_f2_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b7_dsta_f4_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b7_dsta",
+    "fold": 4,
+    "seed": 0,
+    "run": "ncv_b7_dsta_f4_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_loomhaz_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "nfull_loomhaz_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b1_probe_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "nfull_b1_probe_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b1_probe_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "nfull_b1_probe_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b2_dsa_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b2_dsa",
+    "seed": 1,
+    "run": "nfull_b2_dsa_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b3_top_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b3_top",
+    "seed": 0,
+    "run": "nfull_b3_top_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b3_top_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b3_top",
+    "seed": 2,
+    "run": "nfull_b3_top_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b4_riskprop_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b4_riskprop",
+    "seed": 1,
+    "run": "nfull_b4_riskprop_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b5_preact_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b5_preact",
+    "seed": 0,
+    "run": "nfull_b5_preact_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b5_preact_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b5_preact",
+    "seed": 2,
+    "run": "nfull_b5_preact_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b6_flara_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b6_flara",
+    "seed": 1,
+    "run": "nfull_b6_flara_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b7_dsta_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b7_dsta",
+    "seed": 0,
+    "run": "nfull_b7_dsta_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b7_dsta_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b7_dsta",
+    "seed": 2,
+    "run": "nfull_b7_dsta_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_loomhaz_f0_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 2,
+    "run": "ncv_loomhaz_f0_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_loomhaz_f1_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 2,
+    "run": "ncv_loomhaz_f1_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_loomhaz_f2_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 2,
+    "run": "ncv_loomhaz_f2_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_loomhaz_f3_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 3,
+    "seed": 2,
+    "run": "ncv_loomhaz_f3_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_loomhaz_f4_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 4,
+    "seed": 2,
+    "run": "ncv_loomhaz_f4_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_agents_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "inputs": "video,ego",
+    "run": "ncv_abl_no_agents_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_td_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "td": 0,
+    "run": "ncv_abl_no_td_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_td_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "td": 0,
+    "run": "ncv_abl_no_td_f2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_pooled_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "no_decomposed": true,
+    "run": "ncv_abl_pooled_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_with_age_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "agent_feats": "looming+age",
+    "run": "ncv_abl_with_age_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_with_age_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "agent_feats": "looming+age",
+    "run": "ncv_abl_with_age_f2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_raw_boxes_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "agent_feats": "raw",
+    "run": "ncv_abl_raw_boxes_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_tau_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "agent_feats": "looming-minus:rho+log_tau+rho_1s+log_tau_1s",
+    "run": "ncv_abl_no_tau_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_tau_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "agent_feats": "looming-minus:rho+log_tau+rho_1s+log_tau_1s",
+    "run": "ncv_abl_no_tau_f2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_bce_same_net_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "loss": "bce",
+    "inputs": "video,agents,ego",
+    "run": "ncv_abl_bce_same_net_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_multi_same_net_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "loss": "multi",
+    "inputs": "video,agents,ego",
+    "run": "ncv_abl_multi_same_net_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_multi_same_net_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "loss": "multi",
+    "inputs": "video,agents,ego",
+    "run": "ncv_abl_multi_same_net_f2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_td_monotone_riskprop_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "loss": "riskprop",
+    "inputs": "video,agents,ego",
+    "run": "ncv_abl_td_monotone_riskprop_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_offset_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "agent_feats": "looming-minus:m+m_dot+m_star+c",
+    "run": "ncv_abl_no_offset_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_offset_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "agent_feats": "looming-minus:m+m_dot+m_star+c",
+    "run": "ncv_abl_no_offset_f2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_bearing_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "agent_feats": "looming-minus:bearing_rate",
+    "run": "ncv_abl_no_bearing_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_video_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "inputs": "agents,ego",
+    "run": "ncv_abl_no_video_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_video_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "inputs": "agents,ego",
+    "run": "ncv_abl_no_video_f2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_ego_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "inputs": "video,agents",
+    "run": "ncv_abl_no_ego_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_drop_censored_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "drop_censored": true,
+    "run": "ncv_abl_drop_censored_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_drop_censored_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "drop_censored": true,
+    "run": "ncv_abl_drop_censored_f2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_td_j1_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "td_js": "1",
+    "run": "ncv_abl_td_j1_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_td_j5_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "td_js": "5",
+    "run": "ncv_abl_td_j5_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_td_j5_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "td_js": "5",
+    "run": "ncv_abl_td_j5_f2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_agent_drop_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "agent_drop": 0,
+    "run": "ncv_abl_no_agent_drop_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_k24_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "max_agents": 24,
+    "run": "ncv_abl_k24_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_k24_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "max_agents": 24,
+    "run": "ncv_abl_k24_f2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_norm_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "no_norm": true,
+    "run": "ncv_abl_no_norm_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_censor_alert_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "censor_alert": true,
+    "run": "ncv_abl_censor_alert_f0"
+   },
+   "hours": 1.5
+  }
+ ],
+ "gpu1": [
+  {
+   "name": "pre_dad_test",
+   "script": "preprocess.py",
+   "hours": 1.5,
+   "args": {
+    "dataset": "dad",
+    "split": "test",
+    "precision": "autocast"
+   }
+  },
+  {
+   "name": "pre_ccd_test",
+   "script": "preprocess.py",
+   "hours": 1.5,
+   "args": {
+    "dataset": "ccd",
+    "split": "test",
+    "precision": "autocast"
+   }
+  },
+  {
+   "name": "x_nexar_to_dad_loomhaz_s0",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "dad",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "x_nexar_to_dad_loomhaz_s0"
+   }
+  },
+  {
+   "name": "x_nexar_to_dad_loomhaz_s1",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "dad",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "x_nexar_to_dad_loomhaz_s1"
+   }
+  },
+  {
+   "name": "x_nexar_to_dad_loomhaz_s2",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "dad",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "x_nexar_to_dad_loomhaz_s2"
+   }
+  },
+  {
+   "name": "x_nexar_to_dad_b1_probe_s0",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "dad",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "x_nexar_to_dad_b1_probe_s0"
+   }
+  },
+  {
+   "name": "x_nexar_to_dad_b1_probe_s1",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "dad",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "x_nexar_to_dad_b1_probe_s1"
+   }
+  },
+  {
+   "name": "x_nexar_to_dad_b1_probe_s2",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "dad",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "x_nexar_to_dad_b1_probe_s2"
+   }
+  },
+  {
+   "name": "x_nexar_to_dad_b3_top_s0",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "dad",
+    "method": "b3_top",
+    "seed": 0,
+    "run": "x_nexar_to_dad_b3_top_s0"
+   }
+  },
+  {
+   "name": "x_nexar_to_dad_b3_top_s1",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "dad",
+    "method": "b3_top",
+    "seed": 1,
+    "run": "x_nexar_to_dad_b3_top_s1"
+   }
+  },
+  {
+   "name": "x_nexar_to_dad_b3_top_s2",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "dad",
+    "method": "b3_top",
+    "seed": 2,
+    "run": "x_nexar_to_dad_b3_top_s2"
+   }
+  },
+  {
+   "name": "x_nexar_to_dad_b4_riskprop_s0",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "dad",
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "x_nexar_to_dad_b4_riskprop_s0"
+   }
+  },
+  {
+   "name": "x_nexar_to_dad_b4_riskprop_s1",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "dad",
+    "method": "b4_riskprop",
+    "seed": 1,
+    "run": "x_nexar_to_dad_b4_riskprop_s1"
+   }
+  },
+  {
+   "name": "x_nexar_to_dad_b4_riskprop_s2",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "dad",
+    "method": "b4_riskprop",
+    "seed": 2,
+    "run": "x_nexar_to_dad_b4_riskprop_s2"
+   }
+  },
+  {
+   "name": "x_nexar_to_ccd_loomhaz_s0",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "ccd",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "x_nexar_to_ccd_loomhaz_s0"
+   }
+  },
+  {
+   "name": "x_nexar_to_ccd_loomhaz_s1",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "ccd",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "x_nexar_to_ccd_loomhaz_s1"
+   }
+  },
+  {
+   "name": "x_nexar_to_ccd_loomhaz_s2",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "ccd",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "x_nexar_to_ccd_loomhaz_s2"
+   }
+  },
+  {
+   "name": "x_nexar_to_ccd_b1_probe_s0",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "x_nexar_to_ccd_b1_probe_s0"
+   }
+  },
+  {
+   "name": "x_nexar_to_ccd_b1_probe_s1",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "x_nexar_to_ccd_b1_probe_s1"
+   }
+  },
+  {
+   "name": "x_nexar_to_ccd_b1_probe_s2",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "ccd",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "x_nexar_to_ccd_b1_probe_s2"
+   }
+  },
+  {
+   "name": "x_nexar_to_ccd_b3_top_s0",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "ccd",
+    "method": "b3_top",
+    "seed": 0,
+    "run": "x_nexar_to_ccd_b3_top_s0"
+   }
+  },
+  {
+   "name": "x_nexar_to_ccd_b3_top_s1",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "ccd",
+    "method": "b3_top",
+    "seed": 1,
+    "run": "x_nexar_to_ccd_b3_top_s1"
+   }
+  },
+  {
+   "name": "x_nexar_to_ccd_b3_top_s2",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "ccd",
+    "method": "b3_top",
+    "seed": 2,
+    "run": "x_nexar_to_ccd_b3_top_s2"
+   }
+  },
+  {
+   "name": "x_nexar_to_ccd_b4_riskprop_s0",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "x_nexar_to_ccd_b4_riskprop_s0"
+   }
+  },
+  {
+   "name": "x_nexar_to_ccd_b4_riskprop_s1",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "seed": 1,
+    "run": "x_nexar_to_ccd_b4_riskprop_s1"
+   }
+  },
+  {
+   "name": "x_nexar_to_ccd_b4_riskprop_s2",
+   "script": "train_head.py",
+   "hours": 1.5,
+   "args": {
+    "data": "/kaggle/input,{OUT}",
+    "protocol": "cross",
+    "train_set": "nexar_train",
+    "eval_set": "ccd",
+    "method": "b4_riskprop",
+    "seed": 2,
+    "run": "x_nexar_to_ccd_b4_riskprop_s2"
+   }
+  },
+  {
+   "name": "ncv_b7_dsta_f1_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b7_dsta",
+    "fold": 1,
+    "seed": 0,
+    "run": "ncv_b7_dsta_f1_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_b7_dsta_f3_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "b7_dsta",
+    "fold": 3,
+    "seed": 0,
+    "run": "ncv_b7_dsta_f3_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_loomhaz_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "nfull_loomhaz_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_loomhaz_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "nfull_loomhaz_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b1_probe_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "nfull_b1_probe_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b2_dsa_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b2_dsa",
+    "seed": 0,
+    "run": "nfull_b2_dsa_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b2_dsa_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b2_dsa",
+    "seed": 2,
+    "run": "nfull_b2_dsa_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b3_top_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b3_top",
+    "seed": 1,
+    "run": "nfull_b3_top_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b4_riskprop_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "nfull_b4_riskprop_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b4_riskprop_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b4_riskprop",
+    "seed": 2,
+    "run": "nfull_b4_riskprop_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b5_preact_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b5_preact",
+    "seed": 1,
+    "run": "nfull_b5_preact_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b6_flara_s0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b6_flara",
+    "seed": 0,
+    "run": "nfull_b6_flara_s0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b6_flara_s2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b6_flara",
+    "seed": 2,
+    "run": "nfull_b6_flara_s2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "nfull_b7_dsta_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_full",
+    "method": "b7_dsta",
+    "seed": 1,
+    "run": "nfull_b7_dsta_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_loomhaz_f0_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 1,
+    "run": "ncv_loomhaz_f0_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_loomhaz_f1_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 1,
+    "run": "ncv_loomhaz_f1_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_loomhaz_f2_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 1,
+    "run": "ncv_loomhaz_f2_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_loomhaz_f3_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 3,
+    "seed": 1,
+    "run": "ncv_loomhaz_f3_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_loomhaz_f4_s1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 4,
+    "seed": 1,
+    "run": "ncv_loomhaz_f4_s1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_agents_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "inputs": "video,ego",
+    "run": "ncv_abl_no_agents_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_agents_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "inputs": "video,ego",
+    "run": "ncv_abl_no_agents_f2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_td_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "td": 0,
+    "run": "ncv_abl_no_td_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_pooled_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "no_decomposed": true,
+    "run": "ncv_abl_pooled_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_pooled_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "no_decomposed": true,
+    "run": "ncv_abl_pooled_f2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_with_age_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "agent_feats": "looming+age",
+    "run": "ncv_abl_with_age_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_raw_boxes_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "agent_feats": "raw",
+    "run": "ncv_abl_raw_boxes_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_raw_boxes_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "agent_feats": "raw",
+    "run": "ncv_abl_raw_boxes_f2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_tau_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "agent_feats": "looming-minus:rho+log_tau+rho_1s+log_tau_1s",
+    "run": "ncv_abl_no_tau_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_bce_same_net_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "loss": "bce",
+    "inputs": "video,agents,ego",
+    "run": "ncv_abl_bce_same_net_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_bce_same_net_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "loss": "bce",
+    "inputs": "video,agents,ego",
+    "run": "ncv_abl_bce_same_net_f2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_multi_same_net_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "loss": "multi",
+    "inputs": "video,agents,ego",
+    "run": "ncv_abl_multi_same_net_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_td_monotone_riskprop_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "loss": "riskprop",
+    "inputs": "video,agents,ego",
+    "run": "ncv_abl_td_monotone_riskprop_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_td_monotone_riskprop_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "loss": "riskprop",
+    "inputs": "video,agents,ego",
+    "run": "ncv_abl_td_monotone_riskprop_f2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_offset_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "agent_feats": "looming-minus:m+m_dot+m_star+c",
+    "run": "ncv_abl_no_offset_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_bearing_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "agent_feats": "looming-minus:bearing_rate",
+    "run": "ncv_abl_no_bearing_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_bearing_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "agent_feats": "looming-minus:bearing_rate",
+    "run": "ncv_abl_no_bearing_f2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_video_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "inputs": "agents,ego",
+    "run": "ncv_abl_no_video_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_ego_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "inputs": "video,agents",
+    "run": "ncv_abl_no_ego_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_ego_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "inputs": "video,agents",
+    "run": "ncv_abl_no_ego_f2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_drop_censored_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "drop_censored": true,
+    "run": "ncv_abl_drop_censored_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_td_j1_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "td_js": "1",
+    "run": "ncv_abl_td_j1_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_td_j1_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "td_js": "1",
+    "run": "ncv_abl_td_j1_f2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_td_j5_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "td_js": "5",
+    "run": "ncv_abl_td_j5_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_agent_drop_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "agent_drop": 0,
+    "run": "ncv_abl_no_agent_drop_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_agent_drop_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "agent_drop": 0,
+    "run": "ncv_abl_no_agent_drop_f2"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_k24_f1",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 1,
+    "seed": 0,
+    "max_agents": 24,
+    "run": "ncv_abl_k24_f1"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_norm_f0",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 0,
+    "seed": 0,
+    "no_norm": true,
+    "run": "ncv_abl_no_norm_f0"
+   },
+   "hours": 1.5
+  },
+  {
+   "name": "ncv_abl_no_norm_f2",
+   "script": "train_head.py",
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "nexar_cv",
+    "method": "loomhaz",
+    "fold": 2,
+    "seed": 0,
+    "no_norm": true,
+    "run": "ncv_abl_no_norm_f2"
+   },
+   "hours": 1.5
+  }
+ ]
+}

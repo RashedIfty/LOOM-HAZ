@@ -1,0 +1,72 @@
+{
+ "session_hours": 11.5,
+ "pip": [
+  "ultralytics",
+  "lap>=0.5.12",
+  "av"
+ ],
+ "gpu0": [
+  {
+   "name": "ntrx_s0",
+   "script": "preprocess.py",
+   "hours": 9.0,
+   "args": {
+    "dataset": "nexar_train",
+    "shard": 0,
+    "n_shards": 2,
+    "out_name": "nexar_train_x",
+    "precision": "autocast",
+    "extras": true,
+    "no_tok": true,
+    "crop_n": 16
+   }
+  },
+  {
+   "name": "ntex_s0",
+   "script": "preprocess.py",
+   "hours": 2.2,
+   "args": {
+    "dataset": "nexar_test",
+    "shard": 0,
+    "n_shards": 2,
+    "out_name": "nexar_test_x",
+    "precision": "autocast",
+    "extras": true,
+    "no_tok": true,
+    "crop_n": 16
+   }
+  }
+ ],
+ "gpu1": [
+  {
+   "name": "ntrx_s1",
+   "script": "preprocess.py",
+   "hours": 9.0,
+   "args": {
+    "dataset": "nexar_train",
+    "shard": 1,
+    "n_shards": 2,
+    "out_name": "nexar_train_x",
+    "precision": "autocast",
+    "extras": true,
+    "no_tok": true,
+    "crop_n": 16
+   }
+  },
+  {
+   "name": "ntex_s1",
+   "script": "preprocess.py",
+   "hours": 2.2,
+   "args": {
+    "dataset": "nexar_test",
+    "shard": 1,
+    "n_shards": 2,
+    "out_name": "nexar_test_x",
+    "precision": "autocast",
+    "extras": true,
+    "no_tok": true,
+    "crop_n": 16
+   }
+  }
+ ]
+}

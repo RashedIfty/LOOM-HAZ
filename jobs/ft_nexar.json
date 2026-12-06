@@ -1,0 +1,5 @@
+{"session_hours": 11.0, "resume_glob": "runs/**", "pip": ["av"],
+ "gpu0": [{"name": "ft_loomhaz_s0", "script": "finetune.py", "args": {"data": "/kaggle/input", "method": "loomhaz", "protocol": "nexar_full", "seed": 0, "epochs": 2, "per_epoch": 8000, "bs": 8, "run": "ft_nexar_full_loomhaz_s0"}, "hours": 4.5},
+          {"name": "ft_loomhaz_s1", "script": "finetune.py", "args": {"data": "/kaggle/input", "method": "loomhaz", "protocol": "nexar_full", "seed": 1, "epochs": 2, "per_epoch": 8000, "bs": 8, "run": "ft_nexar_full_loomhaz_s1"}, "hours": 4.5}],
+ "gpu1": [{"name": "ft_b1_s0", "script": "finetune.py", "args": {"data": "/kaggle/input", "method": "b1_probe", "protocol": "nexar_full", "seed": 0, "epochs": 2, "per_epoch": 8000, "bs": 8, "run": "ft_nexar_full_b1_probe_s0"}, "hours": 4.5},
+          {"name": "ft_b1_s1", "script": "finetune.py", "args": {"data": "/kaggle/input", "method": "b1_probe", "protocol": "nexar_full", "seed": 1, "epochs": 2, "per_epoch": 8000, "bs": 8, "run": "ft_nexar_full_b1_probe_s1"}, "hours": 4.5}]}

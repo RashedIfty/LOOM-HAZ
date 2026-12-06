@@ -1,0 +1,480 @@
+{
+ "session_hours": 8.0,
+ "resume_glob": "runs/**",
+ "pip": [],
+ "gpu0": [
+  {
+   "name": "mx_dad_loomhaz_base_s0",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_dad_loomhaz_base_s0"
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_crop_s0",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_dad_loomhaz_crop_s0",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_cropc_s0",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_dad_loomhaz_cropc_s0",
+    "crop": "crop_c"
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_roi_crop_mem_s0",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_dad_loomhaz_roi_crop_mem_s0",
+    "roi": true,
+    "crop": "crop",
+    "memory": 10
+   }
+  },
+  {
+   "name": "mx_dad_b1_cropc_s0",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "mx_dad_b1_cropc_s0",
+    "crop": "crop_c"
+   }
+  },
+  {
+   "name": "mx_dad_b4_crop_s0",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "b4_riskprop",
+    "seed": 0,
+    "run": "mx_dad_b4_crop_s0",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_roi_s1",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "mx_dad_loomhaz_roi_s1",
+    "roi": true
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_roi_crop_s1",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "mx_dad_loomhaz_roi_crop_s1",
+    "roi": true,
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_roi_cropc_s1",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "mx_dad_loomhaz_roi_cropc_s1",
+    "roi": true,
+    "crop": "crop_c"
+   }
+  },
+  {
+   "name": "mx_dad_b1_crop_s1",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "mx_dad_b1_crop_s1",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_dad_b2_roi_s1",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "b2_dsa",
+    "seed": 1,
+    "run": "mx_dad_b2_roi_s1",
+    "roi": true
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_base_s2",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "mx_dad_loomhaz_base_s2"
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_crop_s2",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "mx_dad_loomhaz_crop_s2",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_cropc_s2",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "mx_dad_loomhaz_cropc_s2",
+    "crop": "crop_c"
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_roi_crop_mem_s2",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "mx_dad_loomhaz_roi_crop_mem_s2",
+    "roi": true,
+    "crop": "crop",
+    "memory": 10
+   }
+  },
+  {
+   "name": "mx_dad_b1_cropc_s2",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "mx_dad_b1_cropc_s2",
+    "crop": "crop_c"
+   }
+  },
+  {
+   "name": "mx_dad_b4_crop_s2",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "b4_riskprop",
+    "seed": 2,
+    "run": "mx_dad_b4_crop_s2",
+    "crop": "crop"
+   }
+  }
+ ],
+ "gpu1": [
+  {
+   "name": "mx_dad_loomhaz_roi_s0",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_dad_loomhaz_roi_s0",
+    "roi": true
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_roi_crop_s0",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_dad_loomhaz_roi_crop_s0",
+    "roi": true,
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_roi_cropc_s0",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 0,
+    "run": "mx_dad_loomhaz_roi_cropc_s0",
+    "roi": true,
+    "crop": "crop_c"
+   }
+  },
+  {
+   "name": "mx_dad_b1_crop_s0",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "b1_probe",
+    "seed": 0,
+    "run": "mx_dad_b1_crop_s0",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_dad_b2_roi_s0",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "b2_dsa",
+    "seed": 0,
+    "run": "mx_dad_b2_roi_s0",
+    "roi": true
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_base_s1",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "mx_dad_loomhaz_base_s1"
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_crop_s1",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "mx_dad_loomhaz_crop_s1",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_cropc_s1",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "mx_dad_loomhaz_cropc_s1",
+    "crop": "crop_c"
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_roi_crop_mem_s1",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 1,
+    "run": "mx_dad_loomhaz_roi_crop_mem_s1",
+    "roi": true,
+    "crop": "crop",
+    "memory": 10
+   }
+  },
+  {
+   "name": "mx_dad_b1_cropc_s1",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "b1_probe",
+    "seed": 1,
+    "run": "mx_dad_b1_cropc_s1",
+    "crop": "crop_c"
+   }
+  },
+  {
+   "name": "mx_dad_b4_crop_s1",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "b4_riskprop",
+    "seed": 1,
+    "run": "mx_dad_b4_crop_s1",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_roi_s2",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "mx_dad_loomhaz_roi_s2",
+    "roi": true
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_roi_crop_s2",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "mx_dad_loomhaz_roi_crop_s2",
+    "roi": true,
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_dad_loomhaz_roi_cropc_s2",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "loomhaz",
+    "seed": 2,
+    "run": "mx_dad_loomhaz_roi_cropc_s2",
+    "roi": true,
+    "crop": "crop_c"
+   }
+  },
+  {
+   "name": "mx_dad_b1_crop_s2",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "b1_probe",
+    "seed": 2,
+    "run": "mx_dad_b1_crop_s2",
+    "crop": "crop"
+   }
+  },
+  {
+   "name": "mx_dad_b2_roi_s2",
+   "script": "train_head.py",
+   "hours": 1.0,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "set_tag": "_x",
+    "method": "b2_dsa",
+    "seed": 2,
+    "run": "mx_dad_b2_roi_s2",
+    "roi": true
+   }
+  }
+ ]
+}

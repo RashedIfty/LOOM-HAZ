@@ -1,0 +1,4 @@
+{"session_hours": 6.5, "pip": ["ultralytics", "lap>=0.5.12", "av"],
+ "gpu0": [{"name": "ccd_s0", "script": "preprocess.py", "args": {"dataset": "ccd", "shard": 0, "n_shards": 2, "precision": "autocast"}, "hours": 4.5},
+          {"name": "dad_test", "script": "preprocess.py", "args": {"dataset": "dad", "split": "test", "precision": "autocast"}, "hours": 1.5}],
+ "gpu1": [{"name": "ccd_s1", "script": "preprocess.py", "args": {"dataset": "ccd", "shard": 1, "n_shards": 2, "precision": "autocast"}, "hours": 5.5}]}

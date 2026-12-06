@@ -1,0 +1,472 @@
+{
+ "session_hours": 9.0,
+ "resume_glob": "runs/**",
+ "pip": [
+  "av"
+ ],
+ "both_first": true,
+ "both": [
+  {
+   "name": "surprise_dad",
+   "script": "surprise.py",
+   "hours": 4.0,
+   "args": {
+    "data": "/kaggle/input",
+    "set_name": "dad",
+    "tmp": "/tmp/surp",
+    "bs": 8
+   }
+  }
+ ],
+ "gpu0": [
+  {
+   "name": "sur_dad_b1_base_s0",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 0,
+    "run": "sur_dad_b1_base_s0",
+    "method": "b1_probe"
+   }
+  },
+  {
+   "name": "sur_dad_b1_sur_s0",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 0,
+    "run": "sur_dad_b1_sur_s0",
+    "method": "b1_probe",
+    "extra_files": "sres=/tmp/surp/dad/sres.npy,smap=/tmp/surp/dad/smap.npy",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "sur_dad_b1_suronly_s0",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 0,
+    "run": "sur_dad_b1_suronly_s0",
+    "method": "b1_probe",
+    "inputs": "extra",
+    "extra_files": "sres=/tmp/surp/dad/sres.npy,smap=/tmp/surp/dad/smap.npy",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "sur_dad_loomhaz_rich_s0",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 0,
+    "run": "sur_dad_loomhaz_rich_s0",
+    "method": "loomhaz",
+    "tok_file": "/tmp/surp/dad/rich.npy"
+   }
+  },
+  {
+   "name": "sur_dad_loomhaz_richsur_s0",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 0,
+    "run": "sur_dad_loomhaz_richsur_s0",
+    "method": "loomhaz",
+    "tok_file": "/tmp/surp/dad/rich.npy",
+    "extra_files": "sres=/tmp/surp/dad/sres.npy,smap=/tmp/surp/dad/smap.npy",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "sur_dad_b4_sur_s0",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 0,
+    "run": "sur_dad_b4_sur_s0",
+    "method": "b4_riskprop",
+    "extra_files": "sres=/tmp/surp/dad/sres.npy,smap=/tmp/surp/dad/smap.npy",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "sur_dad_b1_rich_s1",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 1,
+    "run": "sur_dad_b1_rich_s1",
+    "method": "b1_probe",
+    "tok_file": "/tmp/surp/dad/rich.npy"
+   }
+  },
+  {
+   "name": "sur_dad_b1_richsur_s1",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 1,
+    "run": "sur_dad_b1_richsur_s1",
+    "method": "b1_probe",
+    "tok_file": "/tmp/surp/dad/rich.npy",
+    "extra_files": "sres=/tmp/surp/dad/sres.npy,smap=/tmp/surp/dad/smap.npy",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "sur_dad_loomhaz_base_s1",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 1,
+    "run": "sur_dad_loomhaz_base_s1",
+    "method": "loomhaz"
+   }
+  },
+  {
+   "name": "sur_dad_loomhaz_sur_s1",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 1,
+    "run": "sur_dad_loomhaz_sur_s1",
+    "method": "loomhaz",
+    "extra_files": "sres=/tmp/surp/dad/sres.npy,smap=/tmp/surp/dad/smap.npy",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "sur_dad_b4_base_s1",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 1,
+    "run": "sur_dad_b4_base_s1",
+    "method": "b4_riskprop"
+   }
+  },
+  {
+   "name": "sur_dad_b1_base_s2",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 2,
+    "run": "sur_dad_b1_base_s2",
+    "method": "b1_probe"
+   }
+  },
+  {
+   "name": "sur_dad_b1_sur_s2",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 2,
+    "run": "sur_dad_b1_sur_s2",
+    "method": "b1_probe",
+    "extra_files": "sres=/tmp/surp/dad/sres.npy,smap=/tmp/surp/dad/smap.npy",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "sur_dad_b1_suronly_s2",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 2,
+    "run": "sur_dad_b1_suronly_s2",
+    "method": "b1_probe",
+    "inputs": "extra",
+    "extra_files": "sres=/tmp/surp/dad/sres.npy,smap=/tmp/surp/dad/smap.npy",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "sur_dad_loomhaz_rich_s2",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 2,
+    "run": "sur_dad_loomhaz_rich_s2",
+    "method": "loomhaz",
+    "tok_file": "/tmp/surp/dad/rich.npy"
+   }
+  },
+  {
+   "name": "sur_dad_loomhaz_richsur_s2",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 2,
+    "run": "sur_dad_loomhaz_richsur_s2",
+    "method": "loomhaz",
+    "tok_file": "/tmp/surp/dad/rich.npy",
+    "extra_files": "sres=/tmp/surp/dad/sres.npy,smap=/tmp/surp/dad/smap.npy",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "sur_dad_b4_sur_s2",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 2,
+    "run": "sur_dad_b4_sur_s2",
+    "method": "b4_riskprop",
+    "extra_files": "sres=/tmp/surp/dad/sres.npy,smap=/tmp/surp/dad/smap.npy",
+    "extra_pos": true
+   }
+  }
+ ],
+ "gpu1": [
+  {
+   "name": "sur_dad_b1_rich_s0",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 0,
+    "run": "sur_dad_b1_rich_s0",
+    "method": "b1_probe",
+    "tok_file": "/tmp/surp/dad/rich.npy"
+   }
+  },
+  {
+   "name": "sur_dad_b1_richsur_s0",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 0,
+    "run": "sur_dad_b1_richsur_s0",
+    "method": "b1_probe",
+    "tok_file": "/tmp/surp/dad/rich.npy",
+    "extra_files": "sres=/tmp/surp/dad/sres.npy,smap=/tmp/surp/dad/smap.npy",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "sur_dad_loomhaz_base_s0",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 0,
+    "run": "sur_dad_loomhaz_base_s0",
+    "method": "loomhaz"
+   }
+  },
+  {
+   "name": "sur_dad_loomhaz_sur_s0",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 0,
+    "run": "sur_dad_loomhaz_sur_s0",
+    "method": "loomhaz",
+    "extra_files": "sres=/tmp/surp/dad/sres.npy,smap=/tmp/surp/dad/smap.npy",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "sur_dad_b4_base_s0",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 0,
+    "run": "sur_dad_b4_base_s0",
+    "method": "b4_riskprop"
+   }
+  },
+  {
+   "name": "sur_dad_b1_base_s1",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 1,
+    "run": "sur_dad_b1_base_s1",
+    "method": "b1_probe"
+   }
+  },
+  {
+   "name": "sur_dad_b1_sur_s1",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 1,
+    "run": "sur_dad_b1_sur_s1",
+    "method": "b1_probe",
+    "extra_files": "sres=/tmp/surp/dad/sres.npy,smap=/tmp/surp/dad/smap.npy",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "sur_dad_b1_suronly_s1",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 1,
+    "run": "sur_dad_b1_suronly_s1",
+    "method": "b1_probe",
+    "inputs": "extra",
+    "extra_files": "sres=/tmp/surp/dad/sres.npy,smap=/tmp/surp/dad/smap.npy",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "sur_dad_loomhaz_rich_s1",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 1,
+    "run": "sur_dad_loomhaz_rich_s1",
+    "method": "loomhaz",
+    "tok_file": "/tmp/surp/dad/rich.npy"
+   }
+  },
+  {
+   "name": "sur_dad_loomhaz_richsur_s1",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 1,
+    "run": "sur_dad_loomhaz_richsur_s1",
+    "method": "loomhaz",
+    "tok_file": "/tmp/surp/dad/rich.npy",
+    "extra_files": "sres=/tmp/surp/dad/sres.npy,smap=/tmp/surp/dad/smap.npy",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "sur_dad_b4_sur_s1",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 1,
+    "run": "sur_dad_b4_sur_s1",
+    "method": "b4_riskprop",
+    "extra_files": "sres=/tmp/surp/dad/sres.npy,smap=/tmp/surp/dad/smap.npy",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "sur_dad_b1_rich_s2",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 2,
+    "run": "sur_dad_b1_rich_s2",
+    "method": "b1_probe",
+    "tok_file": "/tmp/surp/dad/rich.npy"
+   }
+  },
+  {
+   "name": "sur_dad_b1_richsur_s2",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 2,
+    "run": "sur_dad_b1_richsur_s2",
+    "method": "b1_probe",
+    "tok_file": "/tmp/surp/dad/rich.npy",
+    "extra_files": "sres=/tmp/surp/dad/sres.npy,smap=/tmp/surp/dad/smap.npy",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "sur_dad_loomhaz_base_s2",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 2,
+    "run": "sur_dad_loomhaz_base_s2",
+    "method": "loomhaz"
+   }
+  },
+  {
+   "name": "sur_dad_loomhaz_sur_s2",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 2,
+    "run": "sur_dad_loomhaz_sur_s2",
+    "method": "loomhaz",
+    "extra_files": "sres=/tmp/surp/dad/sres.npy,smap=/tmp/surp/dad/smap.npy",
+    "extra_pos": true
+   }
+  },
+  {
+   "name": "sur_dad_b4_base_s2",
+   "script": "train_head.py",
+   "hours": 0.8,
+   "args": {
+    "data": "/kaggle/input",
+    "protocol": "dad",
+    "seed": 2,
+    "run": "sur_dad_b4_base_s2",
+    "method": "b4_riskprop"
+   }
+  }
+ ]
+}
