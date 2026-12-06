@@ -613,8 +613,9 @@ if all(sp.values()):
     tta = [sp[g]["mAP_all"]["mean"] for g in ("ft_nexar_full_badas_notr_tta", "ft_nexar_full_badas_spd_tta", "ft_nexar_full_badas_spd12_tta")]
     s1 = (f"Playback-speed augmentation alone does not improve the result at a single playback speed "
           f"({r3(sp['ft_nexar_full_badas_notr']['mAP_all']['mean'])}, compared with {r3(sp['ft_nexar_full_badas']['mAP_all']['mean'])}), "
-          f"and time-rescaled labels reduce it slightly ({r3(sp['ft_nexar_full_badas_spd']['mAP_all']['mean'])} and "
-          f"{r3(sp['ft_nexar_full_badas_spd12']['mAP_all']['mean'])}). ")
+          + ("and time-rescaled labels reduce it slightly (" + (f"{r3(sp['ft_nexar_full_badas_spd']['mAP_all']['mean'])} for both speed ranges"
+             if r3(sp['ft_nexar_full_badas_spd']['mAP_all']['mean']) == r3(sp['ft_nexar_full_badas_spd12']['mAP_all']['mean'])
+             else f"{r3(sp['ft_nexar_full_badas_spd']['mAP_all']['mean'])} and {r3(sp['ft_nexar_full_badas_spd12']['mAP_all']['mean'])}") + "). "))
     s2 = (f"Averaging the predictions over the playback speeds 1, 1.5 and 2 at test time yields {min(tta):.3f} to {max(tta):.3f} for all augmented models; "
           f"however, the model trained with the original labels performs as well as the models trained with time-rescaled labels "
           f"(difference of {r3(c1['diff'])}, CI {ci_txt(c1)}), and the improvement over the baseline with the same test-time averaging "
