@@ -7888,5 +7888,15 @@
    "throughput_note": "decisions every 2nd frame at 10 fps = 5 Hz; real time if 2 * per_frame + per_decision < 200 ms",
    "realtime_budget_ms_per_200ms": 206.78123097586186
   }
+ },
+ "prose_macros": {
+  "SentFullFT": "Training the attentive probe with the censored NLL yields 0.923 in a single run, and training it with the multi-horizon BCE loss of B3 yields 0.926 in a single run; neither difference with respect to BCE is statistically significant (CIs $-$0.006 to 0.015 and $-$0.002 to 0.016).",
+  "SentGroupTwo": "With full fine-tuning, the censored NLL achieves 0.894 in this group, compared with 0.870 for BCE, which is consistent with the hypothesis that a model trained on the complete distribution of the time to event degrades more gradually at the boundary of its horizon. Because only one run with the censored NLL is available, this observation is not conclusive.",
+  "SentLimitSeeds": "First, the attentive probe trained with the censored NLL under full fine-tuning has fewer seeds (1) than the BCE baseline (4), and the standard deviation across seeds on Nexar (approximately 0.006) is as large as most differences between heads; a conclusive ranking of heads under full fine-tuning requires additional runs.",
+  "GroupZeroRange": "0.93 to 0.95",
+  "GroupTwoRange": "0.86 and 0.89",
+  "PlattNexarRaw": "0.094 to 0.100",
+  "PlattNexarPlatt": "0.037 to 0.042",
+  "SentSpeed": "Playback-speed augmentation alone does not improve the result at a single playback speed (0.918, compared with 0.919), and time-rescaled labels reduce it slightly (0.914 and 0.915). Averaging the predictions over the playback speeds 1, 1.5 and 2 at test time yields 0.925 to 0.926 for all augmented models; however, the model trained with the original labels performs as well as the models trained with time-rescaled labels (difference of 0.001, CI $-$0.007 to 0.008), and the improvement over the baseline with the same test-time averaging is not statistically significant (0.003, CI $-$0.003 to 0.010)."
  }
 }

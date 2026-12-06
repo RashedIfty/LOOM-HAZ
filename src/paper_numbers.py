@@ -539,6 +539,93 @@ rows = [
 ]
 # latency: figure (paper_figures.py); parameters and GFLOPs are quoted in the text
 
+
+# ------------------------------------------------------------------ prose that depends on the number of runs
+# Written to paper/tables/macros.tex and used in the manuscript, so that new runs update the text automatically.
+def r3(x):
+    return f"$-${abs(x):.3f}" if x < -0.0005 else f"{abs(x) if abs(x) < 0.0005 else x:.3f}"
+
+
+def runs_phrase(n):
+    return "in a single run" if n == 1 else f"over {n} seeds"
+
+
+def ci_txt(c):
+    return f"{r3(c['ci95'][0])} to {r3(c['ci95'][1])}"
+
+
+def sig(c):
+    return c["ci95"][0] > 0 or c["ci95"][1] < 0
+
+
+M = {}
+BOOT = N["nexar_bootstrap"]
+b, t, a = NX.get("ft_nexar_full_bhaz"), NX.get("ft_nexar_full_top"), NX.get("ft_nexar_full_badas")
+cb, ct = BOOT.get("e2e_bhaz_vs_badas"), BOOT.get("e2e_top_vs_badas")
+if b and t and a and cb and ct:
+    sb, st_ = sig(cb), sig(ct)
+    if not sb and not st_:
+        verdict = "neither difference with respect to BCE is statistically significant"
+    elif sb and st_:
+        verdict = "both differences with respect to BCE are statistically significant"
+    else:
+        which = "censored NLL" if sb else "multi-horizon BCE loss"
+        verdict = f"only the difference of the {which} with respect to BCE is statistically significant"
+    M["SentFullFT"] = (f"Training the attentive probe with the censored NLL yields {r3(b['mAP_all']['mean'])} {runs_phrase(b['n'])}, "
+                       f"and training it with the multi-horizon BCE loss of B3 yields {r3(t['mAP_all']['mean'])} {runs_phrase(t['n'])}; "
+                       f"{verdict} (CIs {ci_txt(cb)} and {ci_txt(ct)}).")
+    g2b, g2a = b["AP_group2"]["mean"], a["AP_group2"]["mean"]
+    if g2b > g2a + 0.005:
+        rel = ("which is consistent with the hypothesis that a model trained on the complete distribution of the time to event "
+               "degrades more gradually at the boundary of its horizon")
+    elif g2b < g2a - 0.005:
+        rel = "so the censored NLL does not degrade more gradually at the boundary of the horizon in this configuration"
+    else:
+        rel = "a comparable value"
+    tail = ("Because only one run with the censored NLL is available, this observation is not conclusive." if b["n"] == 1
+            else f"These values are averages over {b['n']} and {a['n']} seeds, respectively.")
+    M["SentGroupTwo"] = f"With full fine-tuning, the censored NLL achieves {r3(g2b)} in this group, compared with {r3(g2a)} for BCE, {rel}. {tail}"
+    sd_a = a["mAP_all"]["sd"] or 0.0
+    if b["n"] < a["n"]:
+        M["SentLimitSeeds"] = (f"First, the attentive probe trained with the censored NLL under full fine-tuning has fewer seeds ({b['n']}) "
+                               f"than the BCE baseline ({a['n']}), and the standard deviation across seeds on Nexar (approximately {sd_a:.3f}) "
+                               "is as large as most differences between heads; a conclusive ranking of heads under full fine-tuning requires additional runs.")
+    else:
+        M["SentLimitSeeds"] = (f"First, the standard deviation across seeds on Nexar under full fine-tuning (approximately {sd_a:.3f}) is as large "
+                               "as most differences between heads, so the ranking of heads in this configuration rests on a small number of seeds.")
+# time-to-event groups: range of AP at 0.5 s and 1.5 s over the series of the group figure
+gser = [NX[g] for g in ("ft_nexar_full_badas", "ft_nexar_full_bhaz", "ft_nexar_full_loomhaz", "mx_nfull_loomhaz_roi_crop") if NX.get(g)]
+if gser:
+    g0 = [x["AP_group0"]["mean"] for x in gser]
+    g2 = [x["AP_group2"]["mean"] for x in gser]
+    M["GroupZeroRange"] = f"{min(g0):.2f} to {max(g0):.2f}"
+    M["GroupTwoRange"] = f"{min(g2):.2f} and {max(g2):.2f}"
+# Platt scaling on Nexar (full fine-tuning)
+nx_c = [CAL[k] for k in ("nexar_ft_nexar_full_badas", "nexar_ft_nexar_full_bhaz", "nexar_ft_nexar_full_top") if k in CAL]
+if nx_c:
+    M["PlattNexarRaw"] = f"{min(c['raw'] for c in nx_c):.3f} to {max(c['raw'] for c in nx_c):.3f}"
+    M["PlattNexarPlatt"] = f"{min(c['platt'] for c in nx_c):.3f} to {max(c['platt'] for c in nx_c):.3f}"
+# playback-speed augmentation (Discussion)
+sp = {g: NX.get(g) for g in ("ft_nexar_full_badas", "ft_nexar_full_badas_notr", "ft_nexar_full_badas_spd", "ft_nexar_full_badas_spd12",
+                             "ft_nexar_full_badas_notr_tta", "ft_nexar_full_badas_spd_tta", "ft_nexar_full_badas_spd12_tta")}
+if all(sp.values()):
+    c1, c2 = BOOT.get("notr_tta_vs_spd_tta"), BOOT.get("speed_tta_vs_badas_tta")
+    tta = [sp[g]["mAP_all"]["mean"] for g in ("ft_nexar_full_badas_notr_tta", "ft_nexar_full_badas_spd_tta", "ft_nexar_full_badas_spd12_tta")]
+    s1 = (f"Playback-speed augmentation alone does not improve the result at a single playback speed "
+          f"({r3(sp['ft_nexar_full_badas_notr']['mAP_all']['mean'])}, compared with {r3(sp['ft_nexar_full_badas']['mAP_all']['mean'])}), "
+          f"and time-rescaled labels reduce it slightly ({r3(sp['ft_nexar_full_badas_spd']['mAP_all']['mean'])} and "
+          f"{r3(sp['ft_nexar_full_badas_spd12']['mAP_all']['mean'])}). ")
+    s2 = (f"Averaging the predictions over the playback speeds 1, 1.5 and 2 at test time yields {min(tta):.3f} to {max(tta):.3f} for all augmented models; "
+          f"however, the model trained with the original labels performs as well as the models trained with time-rescaled labels "
+          f"(difference of {r3(c1['diff'])}, CI {ci_txt(c1)}), and the improvement over the baseline with the same test-time averaging "
+          f"{'is' if sig(c2) else 'is not'} statistically significant ({r3(c2['diff'])}, CI {ci_txt(c2)}).")
+    M["SentSpeed"] = s1 + s2
+N["prose_macros"] = M
+with open(TAB / "macros.tex", "w") as fh:
+    fh.write("%% Generated by src/paper_numbers.py: sentences whose content depends on the number of runs.\n")
+    for k, v in M.items():
+        fh.write(f"\\newcommand{{\\{k}}}{{{v}}}\n")
+
 PAPER.mkdir(exist_ok=True)
 (PAPER / "numbers.json").write_text(json.dumps(N, indent=1, default=float))
 print("tables:", sorted(p.name for p in TAB.glob("*.tex")))
