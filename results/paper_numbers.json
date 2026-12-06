@@ -6232,52 +6232,68 @@
    "ensemble_mAP_Private": 0.9258886207834328
   },
   "ft_nexar_full_top": {
-   "n": 1,
+   "n": 3,
    "runs": [
-    "ft_nexar_full_top_s0"
+    "ft_nexar_full_top_s0",
+    "ft_nexar_full_top_s1",
+    "ft_nexar_full_top_s2"
    ],
    "mAP_all": {
-    "mean": 0.925612639739402,
-    "sd": null,
+    "mean": 0.9234089714067665,
+    "sd": 0.0019978751293973696,
     "values": [
-     0.925612639739402
+     0.925612639739402,
+     0.9228982289782266,
+     0.9217160455026709
     ]
    },
    "mAP_Public": {
-    "mean": 0.9190286828370547,
-    "sd": null,
+    "mean": 0.9150342028277554,
+    "sd": 0.004177070429188452,
     "values": [
-     0.9190286828370547
+     0.9190286828370547,
+     0.9153781194735418,
+     0.9106958061726695
     ]
    },
    "mAP_Private": {
-    "mean": 0.9325788470460058,
-    "sd": null,
+    "mean": 0.9313951635348019,
+    "sd": 0.0010529897723563371,
     "values": [
-     0.9325788470460058
+     0.9325788470460058,
+     0.9305625782026188,
+     0.9310440653557812
     ]
    },
    "AP_group0": {
-    "mean": 0.9574203166458998,
-    "sd": null,
+    "mean": 0.9544616166361214,
+    "sd": 0.004526991779864684,
     "values": [
-     0.9574203166458998
+     0.9574203166458998,
+     0.9567143203907679,
+     0.9492502128716963
     ]
    },
    "AP_group1": {
-    "mean": 0.9356338374261879,
-    "sd": null,
+    "mean": 0.9355856139345372,
+    "sd": 0.0017090888584975778,
     "values": [
-     0.9356338374261879
+     0.9356338374261879,
+     0.933852923657482,
+     0.9372700807199421
     ]
    },
    "AP_group2": {
-    "mean": 0.883783765146118,
-    "sd": null,
+    "mean": 0.8801796836496406,
+    "sd": 0.003131238193180083,
     "values": [
-     0.883783765146118
+     0.883783765146118,
+     0.8781274428864296,
+     0.8786278429163745
     ]
-   }
+   },
+   "ensemble_mAP_all": 0.9309783916504043,
+   "ensemble_mAP_Private": 0.9377681916391717
   },
   "ft_nexar_full_top_spd": {
    "n": 1,
@@ -6376,52 +6392,68 @@
    }
   },
   "ft_nexar_full_top_tta": {
-   "n": 1,
+   "n": 3,
    "runs": [
-    "ft_nexar_full_top_tta_s0"
+    "ft_nexar_full_top_tta_s0",
+    "ft_nexar_full_top_tta_s1",
+    "ft_nexar_full_top_tta_s2"
    ],
    "mAP_all": {
-    "mean": 0.9281973885275133,
-    "sd": null,
+    "mean": 0.9283037429077368,
+    "sd": 0.0017535500943178977,
     "values": [
-     0.9281973885275133
+     0.9281973885275133,
+     0.9266057906073089,
+     0.9301080495883882
     ]
    },
    "mAP_Public": {
-    "mean": 0.9277744225884571,
-    "sd": null,
+    "mean": 0.9293875627330207,
+    "sd": 0.0020689028674730665,
     "values": [
-     0.9277744225884571
+     0.9277744225884571,
+     0.9286681271596589,
+     0.9317201384509461
     ]
    },
    "mAP_Private": {
-    "mean": 0.9273634878053277,
-    "sd": null,
+    "mean": 0.9272182784447477,
+    "sd": 0.0017387921292025747,
     "values": [
-     0.9273634878053277
+     0.9273634878053277,
+     0.9254114350987094,
+     0.9288799124302062
     ]
    },
    "AP_group0": {
-    "mean": 0.9541395988801116,
-    "sd": null,
+    "mean": 0.9542741589401746,
+    "sd": 0.00028786897181778905,
     "values": [
-     0.9541395988801116
+     0.9541395988801116,
+     0.9540782114305902,
+     0.9546046665098222
     ]
    },
    "AP_group1": {
-    "mean": 0.93493665004167,
-    "sd": null,
+    "mean": 0.9378951264320458,
+    "sd": 0.0041124804425583614,
     "values": [
-     0.93493665004167
+     0.93493665004167,
+     0.9361575247996827,
+     0.9425912044547844
     ]
    },
    "AP_group2": {
-    "mean": 0.8955159166607585,
-    "sd": null,
+    "mean": 0.8927419433509901,
+    "sd": 0.0029859443534626167,
     "values": [
-     0.8955159166607585
+     0.8955159166607585,
+     0.8895816355916539,
+     0.8931282778005579
     ]
-   }
+   },
+   "ensemble_mAP_all": 0.9338958025931946,
+   "ensemble_mAP_Private": 0.9335567074562694
   },
   "ft_nexar_full_tre": {
    "n": 4,
@@ -7706,14 +7738,14 @@
    "n_b": 4
   },
   "e2e_top_vs_badas": {
-   "diff": 0.006974383225043401,
+   "diff": 0.004770714892407879,
    "ci95": [
-    -0.002013846755364412,
-    0.016073674691138413
+    -0.0013838828172660356,
+    0.010900003934875509
    ],
-   "p_le0": 0.062,
+   "p_le0": 0.063,
    "B": 2000,
-   "n_a": 1,
+   "n_a": 3,
    "n_b": 4
   },
   "e2e_badas_vs_frozen_b4": {
@@ -7938,9 +7970,9 @@
    "n": 1
   },
   "nexar_ft_nexar_full_top": {
-   "raw": 0.09867161312875047,
-   "platt": 0.039096112868887214,
-   "n": 1
+   "raw": 0.09678142291095497,
+   "platt": 0.03592348847593336,
+   "n": 3
   },
   "dad_b1_crop": {
    "raw": 0.15471814632239936,
@@ -8188,13 +8220,13 @@
   }
  },
  "prose_macros": {
-  "SentFullFT": "Training the attentive probe with the censored NLL yields 0.923 in a single run, and training it with the multi-horizon BCE loss of B3 yields 0.926 in a single run; neither difference with respect to BCE is statistically significant (CIs $-$0.006 to 0.015 and $-$0.002 to 0.016).",
+  "SentFullFT": "Training the attentive probe with the censored NLL yields 0.923 in a single run, and training it with the multi-horizon BCE loss of B3 yields 0.923 over 3 seeds; neither difference with respect to BCE is statistically significant (CIs $-$0.006 to 0.015 and $-$0.001 to 0.011).",
   "SentGroupTwo": "With full fine-tuning, the censored NLL achieves 0.894 in this group, compared with 0.870 for BCE, which is consistent with the hypothesis that a model trained on the complete distribution of the time to event degrades more gradually at the boundary of its horizon. Because only one run with the censored NLL is available, this observation is not conclusive.",
   "SentLimitSeeds": "First, the attentive probe trained with the censored NLL under full fine-tuning has fewer seeds (1) than the BCE baseline (4), and the standard deviation across seeds on Nexar (approximately 0.006) is as large as most differences between heads; a conclusive ranking of heads under full fine-tuning requires additional runs.",
   "GroupZeroRange": "0.93 to 0.95",
   "GroupTwoRange": "0.86 and 0.89",
   "PlattNexarRaw": "0.094 to 0.100",
-  "PlattNexarPlatt": "0.037 to 0.042",
+  "PlattNexarPlatt": "0.036 to 0.042",
   "SentSpeed": "Playback-speed augmentation alone does not improve the result at a single playback speed (0.923, compared with 0.919), and time-rescaled labels reduce it slightly (0.914 for both speed ranges). Averaging the predictions over the playback speeds 1, 1.5 and 2 at test time yields 0.925 to 0.929 for all augmented models; however, the model trained with the original labels performs as well as the models trained with time-rescaled labels (difference of 0.004, CI $-$0.002 to 0.010), and the improvement over the baseline with the same test-time averaging is not statistically significant (0.003, CI $-$0.003 to 0.010)."
  }
 }
