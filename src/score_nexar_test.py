@@ -71,7 +71,8 @@ def main(sol_path, dirs):
                 r[f"AP_group{g}"] = v
             rows.append(r)
     df = pd.DataFrame(rows)
-    df.to_csv(out_dir / "scores_by_run.csv", index=False)
+    # SCORES_OUT lets partial rescoring (a subset of run folders) write elsewhere without replacing the full table
+    df.to_csv(os.environ.get("SCORES_OUT", out_dir / "scores_by_run.csv"), index=False)
     g = df.drop(columns=["run"]).groupby("group").agg(["mean", "std"]).round(4)
     g.columns = [f"{a}{'' if b == 'mean' else '±'}" for a, b in g.columns]
     pd.set_option("display.width", 220)

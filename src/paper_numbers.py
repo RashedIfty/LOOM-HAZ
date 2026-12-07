@@ -201,6 +201,9 @@ write("dad_ft", rows)
 
 # ------------------------------------------------------------------ Nexar official test
 sc = pd.read_csv(ROOT / "results" / "nexar_test" / "scores_by_run.csv")
+_need = {"nfull_loomhaz", "ft_nexar_full_loomhaz", "ft_nexar_full_badas", "mx_nfull_loomhaz_roi_crop"}
+if not _need.issubset(set(sc.group)):
+    raise SystemExit(f"scores_by_run.csv is incomplete (missing {sorted(_need - set(sc.group))}); rescore all run folders first")
 sol = pd.read_csv(SOL, dtype={"id": str})
 
 
@@ -313,6 +316,7 @@ PAIRS = {
     "speed_tta_vs_badas_tta": ("ft_nexar_full_badas_spd_tta", "ft_nexar_full_badas_tta"),
     "notr_tta_vs_spd_tta": ("ft_nexar_full_badas_notr_tta", "ft_nexar_full_badas_spd_tta"),
     "notr_vs_badas": ("ft_nexar_full_badas_notr", "ft_nexar_full_badas"),
+    "notr_tta_vs_badas_tta": ("ft_nexar_full_badas_notr_tta", "ft_nexar_full_badas_tta"),
 }
 N["nexar_bootstrap"] = {}
 for k, (ga, gb) in PAIRS.items():
@@ -599,8 +603,8 @@ gser = [NX[g] for g in ("ft_nexar_full_badas", "ft_nexar_full_bhaz", "ft_nexar_f
 if gser:
     g0 = [x["AP_group0"]["mean"] for x in gser]
     g2 = [x["AP_group2"]["mean"] for x in gser]
-    M["GroupZeroRange"] = f"{min(g0):.2f} to {max(g0):.2f}"
-    M["GroupTwoRange"] = f"{min(g2):.2f} and {max(g2):.2f}"
+    M["GroupZeroRange"] = (f"{min(g0):.2f}" if f"{min(g0):.2f}" == f"{max(g0):.2f}" else f"{min(g0):.2f} to {max(g0):.2f}")
+    M["GroupTwoRange"] = (f"approximately {min(g2):.2f}" if f"{min(g2):.2f}" == f"{max(g2):.2f}" else f"between {min(g2):.2f} and {max(g2):.2f}")
 # Platt scaling on Nexar (full fine-tuning)
 nx_c = [CAL[k] for k in ("nexar_ft_nexar_full_badas", "nexar_ft_nexar_full_bhaz", "nexar_ft_nexar_full_top") if k in CAL]
 if nx_c:
@@ -613,23 +617,28 @@ if all(sp.values()):
     c1, c2 = BOOT.get("notr_tta_vs_spd_tta"), BOOT.get("speed_tta_vs_badas_tta")
     tta = [sp[g]["mAP_all"]["mean"] for g in ("ft_nexar_full_badas_notr_tta", "ft_nexar_full_badas_spd_tta", "ft_nexar_full_badas_spd12_tta")]
     c0 = BOOT.get("notr_vs_badas")
+    c3 = BOOT.get("notr_tta_vs_badas_tta")
     m_notr, m_base = sp["ft_nexar_full_badas_notr"]["mAP_all"]["mean"], sp["ft_nexar_full_badas"]["mAP_all"]["mean"]
     m_spd, m_spd12 = sp["ft_nexar_full_badas_spd"]["mAP_all"]["mean"], sp["ft_nexar_full_badas_spd12"]["mAP_all"]["mean"]
+    m_base_tta = NX["ft_nexar_full_badas_tta"]["mAP_all"]["mean"]
+    m_notr_tta = sp["ft_nexar_full_badas_notr_tta"]["mAP_all"]["mean"]
+    rescaled = (f"{r3(m_spd)} for both speed ranges" if r3(m_spd) == r3(m_spd12) else f"{r3(m_spd)} and {r3(m_spd12)}")
     if c0 and sig(c0):
-        verb = "improves" if c0["diff"] > 0 else "reduces"
-        s1 = (f"With the original labels, playback-speed augmentation {verb} the result at a single playback speed "
+        s1 = (f"At a single playback speed, augmentation with the original labels {'improves' if c0['diff'] > 0 else 'reduces'} the result "
               f"({r3(m_notr)}, compared with {r3(m_base)}; difference of {r3(c0['diff'])}, CI {ci_txt(c0)}), ")
     else:
-        s1 = (f"With the original labels, playback-speed augmentation does not change the result at a single playback speed significantly "
-              f"({r3(m_notr)}, compared with {r3(m_base)}" + (f"; difference of {r3(c0['diff'])}, CI {ci_txt(c0)}" if c0 else "") + "), ")
-    rescaled = (f"{r3(m_spd)} for both speed ranges" if r3(m_spd) == r3(m_spd12) else f"{r3(m_spd)} and {r3(m_spd12)}")
+        s1 = (f"At a single playback speed, augmentation with the original labels changes the result only slightly and not significantly "
+              f"({r3(m_notr)}, compared with {r3(m_base)}), ")
     s1 += f"whereas time-rescaled labels reduce it ({rescaled}). "
-    s2 = (f"Averaging the predictions over the playback speeds 1, 1.5 and 2 at test time yields {min(tta):.3f} to {max(tta):.3f} for all augmented models; "
-          + ("however, the model trained with the original labels performs as well as the models trained with time-rescaled labels "
-             if not sig(c1) else ("the model trained with the original labels outperforms the models trained with time-rescaled labels "
-             if c1["diff"] > 0 else "the models trained with time-rescaled labels outperform the model trained with the original labels "))
-          + f"(difference of {r3(c1['diff'])}, CI {ci_txt(c1)}), and the improvement over the baseline with the same test-time averaging "
-          f"{'is' if sig(c2) else 'is not'} statistically significant ({r3(c2['diff'])}, CI {ci_txt(c2)}).")
+    s2 = (f"Averaging the predictions over the playback speeds 1, 1.5 and 2 at test time yields {min(tta):.3f} to {max(tta):.3f} for the augmented models, "
+          f"compared with {r3(m_base_tta)} for the baseline with the same averaging. With test-time averaging, the model trained with the original labels "
+          f"exceeds the baseline by {r3(c3['diff'])} (CI {ci_txt(c3)}), which {'is' if sig(c3) else 'is not'} statistically significant, "
+          f"whereas the model trained with time-rescaled labels (speeds 1 to 2) exceeds it by {r3(c2['diff'])} (CI {ci_txt(c2)}), which "
+          f"{'is' if sig(c2) else 'is not'}. ")
+    s2 += ("Time-rescaled labels therefore provide no benefit over the original labels."
+           if not (sig(c1) and c1["diff"] < 0) else "Time-rescaled labels outperform the original labels in this configuration.")
+    M["SpeedTTAOrig"] = r3(m_notr_tta)
+    M["SpeedTTASig"] = "1" if sig(c3) else "0"
     M["SentSpeed"] = s1 + s2
 N["prose_macros"] = M
 with open(TAB / "macros.tex", "w") as fh:
