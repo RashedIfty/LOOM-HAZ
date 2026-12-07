@@ -312,6 +312,7 @@ PAIRS = {
     "e2e_badas_vs_frozen_b4": ("ft_nexar_full_badas", "nfull_b4_riskprop"),
     "speed_tta_vs_badas_tta": ("ft_nexar_full_badas_spd_tta", "ft_nexar_full_badas_tta"),
     "notr_tta_vs_spd_tta": ("ft_nexar_full_badas_notr_tta", "ft_nexar_full_badas_spd_tta"),
+    "notr_vs_badas": ("ft_nexar_full_badas_notr", "ft_nexar_full_badas"),
 }
 N["nexar_bootstrap"] = {}
 for k, (ga, gb) in PAIRS.items():
@@ -611,14 +612,23 @@ sp = {g: NX.get(g) for g in ("ft_nexar_full_badas", "ft_nexar_full_badas_notr", 
 if all(sp.values()):
     c1, c2 = BOOT.get("notr_tta_vs_spd_tta"), BOOT.get("speed_tta_vs_badas_tta")
     tta = [sp[g]["mAP_all"]["mean"] for g in ("ft_nexar_full_badas_notr_tta", "ft_nexar_full_badas_spd_tta", "ft_nexar_full_badas_spd12_tta")]
-    s1 = (f"Playback-speed augmentation alone does not improve the result at a single playback speed "
-          f"({r3(sp['ft_nexar_full_badas_notr']['mAP_all']['mean'])}, compared with {r3(sp['ft_nexar_full_badas']['mAP_all']['mean'])}), "
-          + ("and time-rescaled labels reduce it slightly (" + (f"{r3(sp['ft_nexar_full_badas_spd']['mAP_all']['mean'])} for both speed ranges"
-             if r3(sp['ft_nexar_full_badas_spd']['mAP_all']['mean']) == r3(sp['ft_nexar_full_badas_spd12']['mAP_all']['mean'])
-             else f"{r3(sp['ft_nexar_full_badas_spd']['mAP_all']['mean'])} and {r3(sp['ft_nexar_full_badas_spd12']['mAP_all']['mean'])}") + "). "))
+    c0 = BOOT.get("notr_vs_badas")
+    m_notr, m_base = sp["ft_nexar_full_badas_notr"]["mAP_all"]["mean"], sp["ft_nexar_full_badas"]["mAP_all"]["mean"]
+    m_spd, m_spd12 = sp["ft_nexar_full_badas_spd"]["mAP_all"]["mean"], sp["ft_nexar_full_badas_spd12"]["mAP_all"]["mean"]
+    if c0 and sig(c0):
+        verb = "improves" if c0["diff"] > 0 else "reduces"
+        s1 = (f"With the original labels, playback-speed augmentation {verb} the result at a single playback speed "
+              f"({r3(m_notr)}, compared with {r3(m_base)}; difference of {r3(c0['diff'])}, CI {ci_txt(c0)}), ")
+    else:
+        s1 = (f"With the original labels, playback-speed augmentation does not change the result at a single playback speed significantly "
+              f"({r3(m_notr)}, compared with {r3(m_base)}" + (f"; difference of {r3(c0['diff'])}, CI {ci_txt(c0)}" if c0 else "") + "), ")
+    rescaled = (f"{r3(m_spd)} for both speed ranges" if r3(m_spd) == r3(m_spd12) else f"{r3(m_spd)} and {r3(m_spd12)}")
+    s1 += f"whereas time-rescaled labels reduce it ({rescaled}). "
     s2 = (f"Averaging the predictions over the playback speeds 1, 1.5 and 2 at test time yields {min(tta):.3f} to {max(tta):.3f} for all augmented models; "
-          f"however, the model trained with the original labels performs as well as the models trained with time-rescaled labels "
-          f"(difference of {r3(c1['diff'])}, CI {ci_txt(c1)}), and the improvement over the baseline with the same test-time averaging "
+          + ("however, the model trained with the original labels performs as well as the models trained with time-rescaled labels "
+             if not sig(c1) else ("the model trained with the original labels outperforms the models trained with time-rescaled labels "
+             if c1["diff"] > 0 else "the models trained with time-rescaled labels outperform the model trained with the original labels "))
+          + f"(difference of {r3(c1['diff'])}, CI {ci_txt(c1)}), and the improvement over the baseline with the same test-time averaging "
           f"{'is' if sig(c2) else 'is not'} statistically significant ({r3(c2['diff'])}, CI {ci_txt(c2)}).")
     M["SentSpeed"] = s1 + s2
 N["prose_macros"] = M
