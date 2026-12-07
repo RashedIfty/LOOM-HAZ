@@ -5741,52 +5741,68 @@
    "ensemble_mAP_Private": 0.9218131029826818
   },
   "ft_nexar_full_bhaz": {
-   "n": 1,
+   "n": 3,
    "runs": [
-    "ft_nexar_full_bhaz_s0"
+    "ft_nexar_full_bhaz_s0",
+    "ft_nexar_full_bhaz_s1",
+    "ft_nexar_full_bhaz_s2"
    ],
    "mAP_all": {
-    "mean": 0.92306086019639,
-    "sd": null,
+    "mean": 0.922448421343637,
+    "sd": 0.0017304749227008516,
     "values": [
-     0.92306086019639
+     0.92306086019639,
+     0.9204950126607313,
+     0.9237893911737899
     ]
    },
    "mAP_Public": {
-    "mean": 0.915066852696025,
-    "sd": null,
+    "mean": 0.917002047758655,
+    "sd": 0.0025979683820724886,
     "values": [
-     0.915066852696025
+     0.915066852696025,
+     0.9199547661342583,
+     0.915984524445682
     ]
    },
    "mAP_Private": {
-    "mean": 0.931357437507796,
-    "sd": null,
+    "mean": 0.9288127376538564,
+    "sd": 0.0049517916518354126,
     "values": [
-     0.931357437507796
+     0.931357437507796,
+     0.9231060199530989,
+     0.9319747555006743
     ]
    },
    "AP_group0": {
-    "mean": 0.946796605883562,
-    "sd": null,
+    "mean": 0.9529898720039451,
+    "sd": 0.00606298570614611,
     "values": [
-     0.946796605883562
+     0.946796605883562,
+     0.9532594241058838,
+     0.9589135860223899
     ]
    },
    "AP_group1": {
-    "mean": 0.928031242733284,
-    "sd": null,
+    "mean": 0.9284571371751121,
+    "sd": 0.004711812553052637,
     "values": [
-     0.928031242733284
+     0.928031242733284,
+     0.9239727300365577,
+     0.933367438755495
     ]
    },
    "AP_group2": {
-    "mean": 0.8943547319723238,
-    "sd": null,
+    "mean": 0.8858982548518538,
+    "sd": 0.007765642841257874,
     "values": [
-     0.8943547319723238
+     0.8943547319723238,
+     0.8842528838397525,
+     0.8790871487434847
     ]
-   }
+   },
+   "ensemble_mAP_all": 0.9299733084877498,
+   "ensemble_mAP_Private": 0.935397416998646
   },
   "ft_nexar_full_bhaz_spd": {
    "n": 2,
@@ -7727,14 +7743,14 @@
    "n_b": 3
   },
   "e2e_bhaz_vs_badas": {
-   "diff": 0.004422603682031401,
+   "diff": 0.0038101648292784285,
    "ci95": [
-    -0.006431811871640092,
-    0.01487156132405628
+    -0.0037856011107931854,
+    0.011148783236513209
    ],
-   "p_le0": 0.1995,
+   "p_le0": 0.1575,
    "B": 2000,
-   "n_a": 1,
+   "n_a": 3,
    "n_b": 4
   },
   "e2e_top_vs_badas": {
@@ -7987,9 +8003,9 @@
    "n": 4
   },
   "nexar_ft_nexar_full_bhaz": {
-   "raw": 0.09387952630363762,
-   "platt": 0.042156786625817705,
-   "n": 1
+   "raw": 0.08574413599830773,
+   "platt": 0.0444457300318481,
+   "n": 3
   },
   "nexar_ft_nexar_full_top": {
    "raw": 0.09678142291095497,
@@ -8242,13 +8258,13 @@
   }
  },
  "prose_macros": {
-  "SentFullFT": "Training the attentive probe with the censored NLL yields 0.923 in a single run, and training it with the multi-horizon BCE loss of B3 yields 0.923 over 3 seeds; neither difference with respect to BCE is statistically significant (CIs $-$0.006 to 0.015 and $-$0.001 to 0.011).",
-  "SentGroupTwo": "With full fine-tuning, the censored NLL achieves 0.894 in this group, compared with 0.870 for BCE, which is consistent with the hypothesis that a model trained on the complete distribution of the time to event degrades more gradually at the boundary of its horizon. Because only one run with the censored NLL is available, this observation is not conclusive.",
-  "SentLimitSeeds": "First, the attentive probe trained with the censored NLL under full fine-tuning has fewer seeds (1) than the BCE baseline (4), and the standard deviation across seeds on Nexar (approximately 0.006) is as large as most differences between heads; a conclusive ranking of heads under full fine-tuning requires additional runs.",
+  "SentFullFT": "Training the attentive probe with the censored NLL yields 0.922 over 3 seeds, and training it with the multi-horizon BCE loss of B3 yields 0.923 over 3 seeds; neither difference with respect to BCE is statistically significant (CIs $-$0.004 to 0.011 and $-$0.001 to 0.011).",
+  "SentGroupTwo": "With full fine-tuning, the censored NLL achieves 0.886 in this group, compared with 0.870 for BCE, which is consistent with the hypothesis that a model trained on the complete distribution of the time to event degrades more gradually at the boundary of its horizon. These values are averages over 3 and 4 seeds, respectively.",
+  "SentLimitSeeds": "First, the attentive probe trained with the censored NLL under full fine-tuning has fewer seeds (3) than the BCE baseline (4), and the standard deviation across seeds on Nexar (approximately 0.006) is as large as most differences between heads; a conclusive ranking of heads under full fine-tuning requires additional runs.",
   "GroupZeroRange": "0.93 to 0.95",
   "GroupTwoRange": "between 0.86 and 0.89",
-  "PlattNexarRaw": "0.094 to 0.100",
-  "PlattNexarPlatt": "0.036 to 0.042",
+  "PlattNexarRaw": "0.086 to 0.100",
+  "PlattNexarPlatt": "0.036 to 0.044",
   "SpeedTTAOrig": "0.929",
   "SpeedTTASig": "1",
   "SentSpeed": "At a single playback speed, augmentation with the original labels changes the result only slightly and not significantly (0.923, compared with 0.919), whereas time-rescaled labels reduce it (0.914 for both speed ranges). Averaging the predictions over the playback speeds 1, 1.5 and 2 at test time yields 0.925 to 0.929 for the augmented models, compared with 0.922 for the baseline with the same averaging. With test-time averaging, the model trained with the original labels exceeds the baseline by 0.007 (CI 0.001 to 0.013), which is statistically significant, whereas the model trained with time-rescaled labels (speeds 1 to 2) exceeds it by 0.003 (CI $-$0.003 to 0.010), which is not. Time-rescaled labels therefore provide no benefit over the original labels."
